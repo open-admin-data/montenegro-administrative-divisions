@@ -1,0 +1,33 @@
+{
+  "id": "ME07",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Herceg Novi",
+    "en": "Herceg Novi",
+    "slug": "herceg-novi-me07"
+  },
+  "code": {
+    "id": "ME07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.505",
+    "lon": "18.529"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/herceg-novi-me07/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

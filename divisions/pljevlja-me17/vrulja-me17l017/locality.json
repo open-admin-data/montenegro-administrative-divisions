@@ -1,0 +1,45 @@
+{
+  "id": "ME17L017",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Vrulja",
+    "en": "Vrulja",
+    "slug": "vrulja-me17l017"
+  },
+  "code": {
+    "id": "ME17L017",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.217",
+    "lon": "19.462"
+  },
+  "metadata": {},
+  "source": {}
+}

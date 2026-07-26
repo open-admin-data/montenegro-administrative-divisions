@@ -1,0 +1,49 @@
+# Kotor — Montenegro Administrative Divisions
+
+> 8 localitys
+> Code: ME08
+> Coordinates: 42.576, 18.619
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Bijela
+
+Code: ME08L004, Coordinates: 42.453, 18.656
+
+
+### Dobrota
+
+Code: ME08L005, Coordinates: 42.454, 18.768
+
+
+### Donji Stoliv
+
+Code: ME08L006, Coordinates: 42.47, 18.711
+
+
+### Lipci
+
+Code: ME08L003, Coordinates: 42.497, 18.658
+
+
+### Muo
+
+Code: ME08L007, Coordinates: 42.432, 18.758
+
+
+### Perast
+
+Code: ME08L002, Coordinates: 42.487, 18.699
+
+
+### Prcanj
+
+Code: ME08L008, Coordinates: 42.458, 18.742
+
+
+### Risan
+
+Code: ME08L001, Coordinates: 42.515, 18.696
+
+

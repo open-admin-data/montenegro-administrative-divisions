@@ -1,0 +1,45 @@
+{
+  "id": "ME16L003",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Boriđje",
+    "en": "Boriđje",
+    "slug": "bori-je-me16l003"
+  },
+  "code": {
+    "id": "ME16L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME16",
+    "level": 1,
+    "name": {
+      "local": "Plužine",
+      "en": "Plužine",
+      "slug": "pluzine-me16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.134",
+    "lon": "18.916"
+  },
+  "metadata": {},
+  "source": {}
+}

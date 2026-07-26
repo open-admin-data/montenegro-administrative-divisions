@@ -1,0 +1,45 @@
+{
+  "id": "ME19L006",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Baošići",
+    "en": "Baošići",
+    "slug": "baosici-me19l006"
+  },
+  "code": {
+    "id": "ME19L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME19",
+    "level": 1,
+    "name": {
+      "local": "Tivat",
+      "en": "Tivat",
+      "slug": "tivat-me19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.443",
+    "lon": "18.63"
+  },
+  "metadata": {},
+  "source": {}
+}

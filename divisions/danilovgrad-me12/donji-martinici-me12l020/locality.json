@@ -1,0 +1,45 @@
+{
+  "id": "ME12L020",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Donji Martinići",
+    "en": "Donji Martinići",
+    "slug": "donji-martinici-me12l020"
+  },
+  "code": {
+    "id": "ME12L020",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME12",
+    "level": 1,
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.539",
+    "lon": "19.178"
+  },
+  "metadata": {},
+  "source": {}
+}

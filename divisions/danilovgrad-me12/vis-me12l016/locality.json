@@ -1,0 +1,45 @@
+{
+  "id": "ME12L016",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Viš",
+    "en": "Viš",
+    "slug": "vis-me12l016"
+  },
+  "code": {
+    "id": "ME12L016",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME12",
+    "level": 1,
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.613",
+    "lon": "19.063"
+  },
+  "metadata": {},
+  "source": {}
+}

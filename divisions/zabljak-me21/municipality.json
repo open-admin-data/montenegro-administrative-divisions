@@ -1,0 +1,33 @@
+{
+  "id": "ME21",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Žabljak",
+    "en": "Žabljak",
+    "slug": "zabljak-me21"
+  },
+  "code": {
+    "id": "ME21",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.119",
+    "lon": "19.177"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/zabljak-me21/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

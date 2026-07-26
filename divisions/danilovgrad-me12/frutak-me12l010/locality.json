@@ -1,0 +1,45 @@
+{
+  "id": "ME12L010",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Frutak",
+    "en": "Frutak",
+    "slug": "frutak-me12l010"
+  },
+  "code": {
+    "id": "ME12L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME12",
+    "level": 1,
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.586",
+    "lon": "19.06"
+  },
+  "metadata": {},
+  "source": {}
+}

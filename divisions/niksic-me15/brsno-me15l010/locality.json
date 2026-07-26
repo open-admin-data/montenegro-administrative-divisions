@@ -1,0 +1,45 @@
+{
+  "id": "ME15L010",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Bršno",
+    "en": "Bršno",
+    "slug": "brsno-me15l010"
+  },
+  "code": {
+    "id": "ME15L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME15",
+    "level": 1,
+    "name": {
+      "local": "Nikšic",
+      "en": "Nikšic",
+      "slug": "niksic-me15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.727",
+    "lon": "19.025"
+  },
+  "metadata": {},
+  "source": {}
+}

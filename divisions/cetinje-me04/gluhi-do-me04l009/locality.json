@@ -1,0 +1,45 @@
+{
+  "id": "ME04L009",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Gluhi Do",
+    "en": "Gluhi Do",
+    "slug": "gluhi-do-me04l009"
+  },
+  "code": {
+    "id": "ME04L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME04",
+    "level": 1,
+    "name": {
+      "local": "Cetinje",
+      "en": "Cetinje",
+      "slug": "cetinje-me04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.307",
+    "lon": "18.953"
+  },
+  "metadata": {},
+  "source": {}
+}

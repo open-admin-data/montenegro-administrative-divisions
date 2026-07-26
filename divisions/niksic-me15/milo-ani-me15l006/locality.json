@@ -1,0 +1,45 @@
+{
+  "id": "ME15L006",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Milođani",
+    "en": "Milođani",
+    "slug": "milo-ani-me15l006"
+  },
+  "code": {
+    "id": "ME15L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME15",
+    "level": 1,
+    "name": {
+      "local": "Nikšic",
+      "en": "Nikšic",
+      "slug": "niksic-me15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.829",
+    "lon": "18.904"
+  },
+  "metadata": {},
+  "source": {}
+}

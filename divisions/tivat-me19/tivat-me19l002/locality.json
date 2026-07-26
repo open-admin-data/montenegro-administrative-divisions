@@ -1,0 +1,45 @@
+{
+  "id": "ME19L002",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Tivat",
+    "en": "Tivat",
+    "slug": "tivat-me19l002"
+  },
+  "code": {
+    "id": "ME19L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME19",
+    "level": 1,
+    "name": {
+      "local": "Tivat",
+      "en": "Tivat",
+      "slug": "tivat-me19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.436",
+    "lon": "18.696"
+  },
+  "metadata": {},
+  "source": {}
+}

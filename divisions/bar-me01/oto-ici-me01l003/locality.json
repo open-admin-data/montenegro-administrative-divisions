@@ -1,0 +1,45 @@
+{
+  "id": "ME01L003",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Otođići",
+    "en": "Otođići",
+    "slug": "oto-ici-me01l003"
+  },
+  "code": {
+    "id": "ME01L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME01",
+    "level": 1,
+    "name": {
+      "local": "Bar",
+      "en": "Bar",
+      "slug": "bar-me01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.256",
+    "lon": "18.988"
+  },
+  "metadata": {},
+  "source": {}
+}

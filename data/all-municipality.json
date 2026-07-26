@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ME01",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bar",
+      "en": "Bar",
+      "slug": "bar-me01"
+    },
+    "code": {
+      "id": "ME01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.173",
+      "lon": "19.142"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/bar-me01/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME02",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ulcinj",
+      "en": "Ulcinj",
+      "slug": "ulcinj-me02"
+    },
+    "code": {
+      "id": "ME02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.969",
+      "lon": "19.287"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/ulcinj-me02/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME03",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Budva",
+      "en": "Budva",
+      "slug": "budva-me03"
+    },
+    "code": {
+      "id": "ME03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.317",
+      "lon": "18.84"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/budva-me03/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME04",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cetinje",
+      "en": "Cetinje",
+      "slug": "cetinje-me04"
+    },
+    "code": {
+      "id": "ME04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.528",
+      "lon": "18.859"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/cetinje-me04/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME05",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rožaje",
+      "en": "Rožaje",
+      "slug": "rozaje-me05"
+    },
+    "code": {
+      "id": "ME05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.874",
+      "lon": "20.175"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/rozaje-me05/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME06",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Plav",
+      "en": "Plav",
+      "slug": "plav-me06"
+    },
+    "code": {
+      "id": "ME06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.6",
+      "lon": "19.936"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/plav-me06/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME07",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Herceg Novi",
+      "en": "Herceg Novi",
+      "slug": "herceg-novi-me07"
+    },
+    "code": {
+      "id": "ME07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.505",
+      "lon": "18.529"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/herceg-novi-me07/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME08",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kotor",
+      "en": "Kotor",
+      "slug": "kotor-me08"
+    },
+    "code": {
+      "id": "ME08",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.576",
+      "lon": "18.619"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/kotor-me08/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME09",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andrijevica",
+      "en": "Andrijevica",
+      "slug": "andrijevica-me09"
+    },
+    "code": {
+      "id": "ME09",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.706",
+      "lon": "19.77"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/andrijevica-me09/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME10",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Berane",
+      "en": "Berane",
+      "slug": "berane-me10"
+    },
+    "code": {
+      "id": "ME10",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.846",
+      "lon": "19.94"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/berane-me10/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME11",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bijelo Polje",
+      "en": "Bijelo Polje",
+      "slug": "bijelo-polje-me11"
+    },
+    "code": {
+      "id": "ME11",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.024",
+      "lon": "19.74"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/bijelo-polje-me11/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME12",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12"
+    },
+    "code": {
+      "id": "ME12",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 27
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.594",
+      "lon": "19.11"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/danilovgrad-me12/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME13",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kolašin",
+      "en": "Kolašin",
+      "slug": "kolasin-me13"
+    },
+    "code": {
+      "id": "ME13",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.794",
+      "lon": "19.405"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/kolasin-me13/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME14",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mojkovac",
+      "en": "Mojkovac",
+      "slug": "mojkovac-me14"
+    },
+    "code": {
+      "id": "ME14",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.973",
+      "lon": "19.493"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/mojkovac-me14/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME15",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nikšic",
+      "en": "Nikšic",
+      "slug": "niksic-me15"
+    },
+    "code": {
+      "id": "ME15",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.865",
+      "lon": "18.717"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/niksic-me15/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME16",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Plužine",
+      "en": "Plužine",
+      "slug": "pluzine-me16"
+    },
+    "code": {
+      "id": "ME16",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.179",
+      "lon": "18.85"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/pluzine-me16/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME17",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    },
+    "code": {
+      "id": "ME17",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.295",
+      "lon": "19.243"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/pljevlja-me17/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME18",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    },
+    "code": {
+      "id": "ME18",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.498",
+      "lon": "19.347"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/podgorica-me18/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME19",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tivat",
+      "en": "Tivat",
+      "slug": "tivat-me19"
+    },
+    "code": {
+      "id": "ME19",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.43",
+      "lon": "18.717"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/tivat-me19/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME20",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    },
+    "code": {
+      "id": "ME20",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.976",
+      "lon": "19.099"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/a-avnik-me20/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  },
+  {
+    "id": "ME21",
+    "level": 1,
+    "level_name": {
+      "local": "Opština",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    },
+    "code": {
+      "id": "ME21",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "locality": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.119",
+      "lon": "19.177"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/me/municipalities/zabljak-me21/",
+      "api": "https://openadmindata.org/api/me/"
+    }
+  }
+]

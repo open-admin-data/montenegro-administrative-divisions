@@ -1,0 +1,45 @@
+{
+  "id": "ME18L001",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Biođe",
+    "en": "Biođe",
+    "slug": "bio-e-me18l001"
+  },
+  "code": {
+    "id": "ME18L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.513",
+    "lon": "19.351"
+  },
+  "metadata": {},
+  "source": {}
+}

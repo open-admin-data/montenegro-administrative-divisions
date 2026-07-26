@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ME17L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å ljuke",
+      "en": "Å ljuke",
+      "slug": "a-ljuke-me17l011"
+    },
+    "code": {
+      "id": "ME17L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.361",
+      "lon": "19.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å ula",
+      "en": "Å ula",
+      "slug": "a-ula-me17l010"
+    },
+    "code": {
+      "id": "ME17L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.385",
+      "lon": "19.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ã�urÄ‘evića Tara",
+      "en": "Ã�urÄ‘evića Tara",
+      "slug": "a-ura-evica-tara-me17l001"
+    },
+    "code": {
+      "id": "ME17L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.159",
+      "lon": "19.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bobovo",
+      "en": "Bobovo",
+      "slug": "bobovo-me17l007"
+    },
+    "code": {
+      "id": "ME17L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.271",
+      "lon": "19.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Čestin",
+      "en": "Čestin",
+      "slug": "cestin-me17l006"
+    },
+    "code": {
+      "id": "ME17L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.418",
+      "lon": "19.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Glibaći",
+      "en": "Glibaći",
+      "slug": "glibaci-me17l015"
+    },
+    "code": {
+      "id": "ME17L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.22",
+      "lon": "19.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kosanica",
+      "en": "Kosanica",
+      "slug": "kosanica-me17l012"
+    },
+    "code": {
+      "id": "ME17L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.205",
+      "lon": "19.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kovađevići",
+      "en": "Kovađevići",
+      "slug": "kova-evici-me17l005"
+    },
+    "code": {
+      "id": "ME17L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.473",
+      "lon": "19.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kukavice",
+      "en": "Kukavice",
+      "slug": "kukavice-me17l003"
+    },
+    "code": {
+      "id": "ME17L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.5",
+      "lon": "19.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L020",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lever Tara",
+      "en": "Lever Tara",
+      "slug": "lever-tara-me17l020"
+    },
+    "code": {
+      "id": "ME17L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.181",
+      "lon": "19.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lijeska",
+      "en": "Lijeska",
+      "slug": "lijeska-me17l009"
+    },
+    "code": {
+      "id": "ME17L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.221",
+      "lon": "19.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Moraice",
+      "en": "Moraice",
+      "slug": "moraice-me17l014"
+    },
+    "code": {
+      "id": "ME17L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.272",
+      "lon": "19.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L016",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Nange",
+      "en": "Nange",
+      "slug": "nange-me17l016"
+    },
+    "code": {
+      "id": "ME17L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.421",
+      "lon": "19.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L021",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17l021"
+    },
+    "code": {
+      "id": "ME17L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.357",
+      "lon": "19.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Potkovađ",
+      "en": "Potkovađ",
+      "slug": "potkova-me17l008"
+    },
+    "code": {
+      "id": "ME17L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.464",
+      "lon": "19.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L019",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Premćani",
+      "en": "Premćani",
+      "slug": "premcani-me17l019"
+    },
+    "code": {
+      "id": "ME17L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.12",
+      "lon": "19.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RaÄ‘evići",
+      "en": "RaÄ‘evići",
+      "slug": "raa-evici-me17l004"
+    },
+    "code": {
+      "id": "ME17L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.444",
+      "lon": "19.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rasova",
+      "en": "Rasova",
+      "slug": "rasova-me17l013"
+    },
+    "code": {
+      "id": "ME17L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.148",
+      "lon": "19.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Trnovice",
+      "en": "Trnovice",
+      "slug": "trnovice-me17l002"
+    },
+    "code": {
+      "id": "ME17L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.354",
+      "lon": "19.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L018",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vaškovo",
+      "en": "Vaškovo",
+      "slug": "vaskovo-me17l018"
+    },
+    "code": {
+      "id": "ME17L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.094",
+      "lon": "19.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L017",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vrulja",
+      "en": "Vrulja",
+      "slug": "vrulja-me17l017"
+    },
+    "code": {
+      "id": "ME17L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.217",
+      "lon": "19.462"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

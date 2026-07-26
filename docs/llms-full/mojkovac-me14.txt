@@ -1,0 +1,14 @@
+# Mojkovac — Montenegro Administrative Divisions
+
+> 1 localitys
+> Code: ME14
+> Coordinates: 42.973, 19.493
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Mojkovac
+
+Code: ME14L001, Coordinates: 42.96, 19.583
+
+

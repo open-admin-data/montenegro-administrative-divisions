@@ -1,0 +1,45 @@
+{
+  "id": "ME07L001",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Herceg-Novi",
+    "en": "Herceg-Novi",
+    "slug": "herceg-novi-me07l001"
+  },
+  "code": {
+    "id": "ME07L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME07",
+    "level": 1,
+    "name": {
+      "local": "Herceg Novi",
+      "en": "Herceg Novi",
+      "slug": "herceg-novi-me07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME07",
+      "level": 1,
+      "name": {
+        "local": "Herceg Novi",
+        "en": "Herceg Novi",
+        "slug": "herceg-novi-me07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.453",
+    "lon": "18.538"
+  },
+  "metadata": {},
+  "source": {}
+}

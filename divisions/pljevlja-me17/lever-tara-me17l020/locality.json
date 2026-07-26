@@ -1,0 +1,45 @@
+{
+  "id": "ME17L020",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Lever Tara",
+    "en": "Lever Tara",
+    "slug": "lever-tara-me17l020"
+  },
+  "code": {
+    "id": "ME17L020",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.181",
+    "lon": "19.248"
+  },
+  "metadata": {},
+  "source": {}
+}

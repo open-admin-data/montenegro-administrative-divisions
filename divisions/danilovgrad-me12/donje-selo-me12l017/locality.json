@@ -1,0 +1,45 @@
+{
+  "id": "ME12L017",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Donje Selo",
+    "en": "Donje Selo",
+    "slug": "donje-selo-me12l017"
+  },
+  "code": {
+    "id": "ME12L017",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME12",
+    "level": 1,
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.544",
+    "lon": "19.171"
+  },
+  "metadata": {},
+  "source": {}
+}

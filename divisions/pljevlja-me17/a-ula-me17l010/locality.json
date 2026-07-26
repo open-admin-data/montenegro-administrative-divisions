@@ -1,0 +1,45 @@
+{
+  "id": "ME17L010",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Å ula",
+    "en": "Å ula",
+    "slug": "a-ula-me17l010"
+  },
+  "code": {
+    "id": "ME17L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.385",
+    "lon": "19.073"
+  },
+  "metadata": {},
+  "source": {}
+}

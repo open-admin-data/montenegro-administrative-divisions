@@ -1,0 +1,45 @@
+{
+  "id": "ME17L002",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Trnovice",
+    "en": "Trnovice",
+    "slug": "trnovice-me17l002"
+  },
+  "code": {
+    "id": "ME17L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.354",
+    "lon": "19.188"
+  },
+  "metadata": {},
+  "source": {}
+}

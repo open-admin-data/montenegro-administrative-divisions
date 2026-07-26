@@ -1,0 +1,45 @@
+{
+  "id": "ME03L005",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Gorica",
+    "en": "Gorica",
+    "slug": "gorica-me03l005"
+  },
+  "code": {
+    "id": "ME03L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME03",
+    "level": 1,
+    "name": {
+      "local": "Budva",
+      "en": "Budva",
+      "slug": "budva-me03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.293",
+    "lon": "18.796"
+  },
+  "metadata": {},
+  "source": {}
+}

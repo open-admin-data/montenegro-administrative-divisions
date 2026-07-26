@@ -1,0 +1,45 @@
+{
+  "id": "ME18L018",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ponari",
+    "en": "Ponari",
+    "slug": "ponari-me18l018"
+  },
+  "code": {
+    "id": "ME18L018",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.317",
+    "lon": "19.183"
+  },
+  "metadata": {},
+  "source": {}
+}

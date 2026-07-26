@@ -1,0 +1,33 @@
+{
+  "id": "ME20",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Å avnik",
+    "en": "Å avnik",
+    "slug": "a-avnik-me20"
+  },
+  "code": {
+    "id": "ME20",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.976",
+    "lon": "19.099"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/a-avnik-me20/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

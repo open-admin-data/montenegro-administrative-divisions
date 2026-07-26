@@ -1,0 +1,59 @@
+# Nikšic — Montenegro Administrative Divisions
+
+> 10 localitys
+> Code: ME15
+> Coordinates: 42.865, 18.717
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Bršno
+
+Code: ME15L010, Coordinates: 42.727, 19.025
+
+
+### Duđice
+
+Code: ME15L002, Coordinates: 42.715, 19.123
+
+
+### Kuta
+
+Code: ME15L003, Coordinates: 42.741, 19.119
+
+
+### Liverovići
+
+Code: ME15L007, Coordinates: 42.742, 19.074
+
+
+### Milođani
+
+Code: ME15L006, Coordinates: 42.829, 18.904
+
+
+### Morakovo
+
+Code: ME15L005, Coordinates: 42.711, 19.175
+
+
+### Nikšić
+
+Code: ME15L001, Coordinates: 42.773, 18.944
+
+
+### Oblatno
+
+Code: ME15L009, Coordinates: 42.759, 19.072
+
+
+### Staro Selo
+
+Code: ME15L008, Coordinates: 42.718, 19.106
+
+
+### Zagrad
+
+Code: ME15L004, Coordinates: 42.75, 19.091
+
+

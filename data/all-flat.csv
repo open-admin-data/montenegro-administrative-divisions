@@ -1,0 +1,23 @@
+# Data from Open Admin Data (https://openadmindata.org/me/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/montenegro-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.municipality,children_count.locality,zip_codes,geo.lat,geo.lon,source_url
+ME01,1,Opština,Municipality,Bar,Bar,bar-me01,ME01,,,,,,9,,42.173,19.142,https://openadmindata.org/me/municipalities/bar-me01/
+ME02,1,Opština,Municipality,Ulcinj,Ulcinj,ulcinj-me02,ME02,,,,,,1,,41.969,19.287,https://openadmindata.org/me/municipalities/ulcinj-me02/
+ME03,1,Opština,Municipality,Budva,Budva,budva-me03,ME03,,,,,,6,,42.317,18.84,https://openadmindata.org/me/municipalities/budva-me03/
+ME04,1,Opština,Municipality,Cetinje,Cetinje,cetinje-me04,ME04,,,,,,14,,42.528,18.859,https://openadmindata.org/me/municipalities/cetinje-me04/
+ME05,1,Opština,Municipality,Rožaje,Rožaje,rozaje-me05,ME05,,,,,,0,,42.874,20.175,https://openadmindata.org/me/municipalities/rozaje-me05/
+ME06,1,Opština,Municipality,Plav,Plav,plav-me06,ME06,,,,,,1,,42.6,19.936,https://openadmindata.org/me/municipalities/plav-me06/
+ME07,1,Opština,Municipality,Herceg Novi,Herceg Novi,herceg-novi-me07,ME07,,,,,,3,,42.505,18.529,https://openadmindata.org/me/municipalities/herceg-novi-me07/
+ME08,1,Opština,Municipality,Kotor,Kotor,kotor-me08,ME08,,,,,,8,,42.576,18.619,https://openadmindata.org/me/municipalities/kotor-me08/
+ME09,1,Opština,Municipality,Andrijevica,Andrijevica,andrijevica-me09,ME09,,,,,,1,,42.706,19.77,https://openadmindata.org/me/municipalities/andrijevica-me09/
+ME10,1,Opština,Municipality,Berane,Berane,berane-me10,ME10,,,,,,0,,42.846,19.94,https://openadmindata.org/me/municipalities/berane-me10/
+ME11,1,Opština,Municipality,Bijelo Polje,Bijelo Polje,bijelo-polje-me11,ME11,,,,,,1,,43.024,19.74,https://openadmindata.org/me/municipalities/bijelo-polje-me11/
+ME12,1,Opština,Municipality,Danilovgrad,Danilovgrad,danilovgrad-me12,ME12,,,,,,27,,42.594,19.11,https://openadmindata.org/me/municipalities/danilovgrad-me12/
+ME13,1,Opština,Municipality,Kolašin,Kolašin,kolasin-me13,ME13,,,,,,4,,42.794,19.405,https://openadmindata.org/me/municipalities/kolasin-me13/
+ME14,1,Opština,Municipality,Mojkovac,Mojkovac,mojkovac-me14,ME14,,,,,,1,,42.973,19.493,https://openadmindata.org/me/municipalities/mojkovac-me14/
+ME15,1,Opština,Municipality,Nikšic,Nikšic,niksic-me15,ME15,,,,,,10,,42.865,18.717,https://openadmindata.org/me/municipalities/niksic-me15/
+ME16,1,Opština,Municipality,Plužine,Plužine,pluzine-me16,ME16,,,,,,5,,43.179,18.85,https://openadmindata.org/me/municipalities/pluzine-me16/
+ME17,1,Opština,Municipality,Pljevlja,Pljevlja,pljevlja-me17,ME17,,,,,,21,,43.295,19.243,https://openadmindata.org/me/municipalities/pljevlja-me17/
+ME18,1,Opština,Municipality,Podgorica,Podgorica,podgorica-me18,ME18,,,,,,32,,42.498,19.347,https://openadmindata.org/me/municipalities/podgorica-me18/
+ME19,1,Opština,Municipality,Tivat,Tivat,tivat-me19,ME19,,,,,,7,,42.43,18.717,https://openadmindata.org/me/municipalities/tivat-me19/
+ME20,1,Opština,Municipality,Å avnik,Å avnik,a-avnik-me20,ME20,,,,,,15,,42.976,19.099,https://openadmindata.org/me/municipalities/a-avnik-me20/
+ME21,1,Opština,Municipality,Žabljak,Žabljak,zabljak-me21,ME21,,,,,,13,,43.119,19.177,https://openadmindata.org/me/municipalities/zabljak-me21/

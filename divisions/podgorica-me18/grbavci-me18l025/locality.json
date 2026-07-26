@@ -1,0 +1,45 @@
+{
+  "id": "ME18L025",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Grbavci",
+    "en": "Grbavci",
+    "slug": "grbavci-me18l025"
+  },
+  "code": {
+    "id": "ME18L025",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.367",
+    "lon": "19.189"
+  },
+  "metadata": {},
+  "source": {}
+}

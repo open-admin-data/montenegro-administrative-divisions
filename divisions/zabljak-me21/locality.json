@@ -1,0 +1,587 @@
+[
+  {
+    "id": "ME21L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å ljivansko",
+      "en": "Å ljivansko",
+      "slug": "a-ljivansko-me21l010"
+    },
+    "code": {
+      "id": "ME21L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.128",
+      "lon": "19.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å umanovac",
+      "en": "Å umanovac",
+      "slug": "a-umanovac-me21l006"
+    },
+    "code": {
+      "id": "ME21L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.155",
+      "lon": "19.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Crna Gora",
+      "en": "Crna Gora",
+      "slug": "crna-gora-me21l009"
+    },
+    "code": {
+      "id": "ME21L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.216",
+      "lon": "19.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Motiđki Gaj",
+      "en": "Motiđki Gaj",
+      "slug": "moti-ki-gaj-me21l013"
+    },
+    "code": {
+      "id": "ME21L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.13",
+      "lon": "19.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ninkovići",
+      "en": "Ninkovići",
+      "slug": "ninkovici-me21l003"
+    },
+    "code": {
+      "id": "ME21L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.18",
+      "lon": "19.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NjegovuÄ‘a",
+      "en": "NjegovuÄ‘a",
+      "slug": "njegovua-a-me21l005"
+    },
+    "code": {
+      "id": "ME21L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.123",
+      "lon": "19.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Novakovići",
+      "en": "Novakovići",
+      "slug": "novakovici-me21l004"
+    },
+    "code": {
+      "id": "ME21L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.087",
+      "lon": "19.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Palež",
+      "en": "Palež",
+      "slug": "palez-me21l002"
+    },
+    "code": {
+      "id": "ME21L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.18",
+      "lon": "19.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pašina Voda",
+      "en": "Pašina Voda",
+      "slug": "pasina-voda-me21l011"
+    },
+    "code": {
+      "id": "ME21L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.102",
+      "lon": "19.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pitomine",
+      "en": "Pitomine",
+      "slug": "pitomine-me21l012"
+    },
+    "code": {
+      "id": "ME21L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.161",
+      "lon": "19.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Podgora",
+      "en": "Podgora",
+      "slug": "podgora-me21l008"
+    },
+    "code": {
+      "id": "ME21L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.199",
+      "lon": "19.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Virak",
+      "en": "Virak",
+      "slug": "virak-me21l007"
+    },
+    "code": {
+      "id": "ME21L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.118",
+      "lon": "19.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21l001"
+    },
+    "code": {
+      "id": "ME21L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.154",
+      "lon": "19.123"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

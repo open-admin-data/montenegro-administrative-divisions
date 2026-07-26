@@ -1,0 +1,45 @@
+{
+  "id": "ME14L001",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mojkovac",
+    "en": "Mojkovac",
+    "slug": "mojkovac-me14l001"
+  },
+  "code": {
+    "id": "ME14L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME14",
+    "level": 1,
+    "name": {
+      "local": "Mojkovac",
+      "en": "Mojkovac",
+      "slug": "mojkovac-me14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME14",
+      "level": 1,
+      "name": {
+        "local": "Mojkovac",
+        "en": "Mojkovac",
+        "slug": "mojkovac-me14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.96",
+    "lon": "19.583"
+  },
+  "metadata": {},
+  "source": {}
+}

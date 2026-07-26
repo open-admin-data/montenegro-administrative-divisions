@@ -1,0 +1,45 @@
+{
+  "id": "ME17L001",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ã�urÄ‘evića Tara",
+    "en": "Ã�urÄ‘evića Tara",
+    "slug": "a-ura-evica-tara-me17l001"
+  },
+  "code": {
+    "id": "ME17L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.159",
+    "lon": "19.297"
+  },
+  "metadata": {},
+  "source": {}
+}

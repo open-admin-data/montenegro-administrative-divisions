@@ -1,0 +1,45 @@
+{
+  "id": "ME04L011",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ođinići",
+    "en": "Ođinići",
+    "slug": "o-inici-me04l011"
+  },
+  "code": {
+    "id": "ME04L011",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME04",
+    "level": 1,
+    "name": {
+      "local": "Cetinje",
+      "en": "Cetinje",
+      "slug": "cetinje-me04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.354",
+    "lon": "18.918"
+  },
+  "metadata": {},
+  "source": {}
+}

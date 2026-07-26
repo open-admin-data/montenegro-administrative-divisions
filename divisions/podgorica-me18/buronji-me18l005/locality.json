@@ -1,0 +1,45 @@
+{
+  "id": "ME18L005",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Buronji",
+    "en": "Buronji",
+    "slug": "buronji-me18l005"
+  },
+  "code": {
+    "id": "ME18L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.431",
+    "lon": "19.102"
+  },
+  "metadata": {},
+  "source": {}
+}

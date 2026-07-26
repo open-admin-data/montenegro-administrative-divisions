@@ -1,0 +1,92 @@
+# Montenegro Administrative Divisions
+
+> Open dataset of Montenegro's administrative hierarchy:
+> 21 municipalitys, 179 localitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total municipalitys: 21
+- Total localitys: 179
+- Coordinates: included (all levels)
+- Last updated: 2026-07-26
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All municipalitys (JSON)](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/data/all-municipality.json)
+- [All localitys (JSON)](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/data/all-locality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/data/schema.json)
+
+## Browse by Municipality
+
+- [Bar](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/bar-me01/) — 9 localitys
+- [Ulcinj](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/ulcinj-me02/) — 1 localitys
+- [Budva](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/budva-me03/) — 6 localitys
+- [Cetinje](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/cetinje-me04/) — 14 localitys
+- [Rožaje](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/rozaje-me05/) — 0 localitys
+- [Plav](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/plav-me06/) — 1 localitys
+- [Herceg Novi](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/herceg-novi-me07/) — 3 localitys
+- [Kotor](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/kotor-me08/) — 8 localitys
+- [Andrijevica](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/andrijevica-me09/) — 1 localitys
+- [Berane](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/berane-me10/) — 0 localitys
+- [Bijelo Polje](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/bijelo-polje-me11/) — 1 localitys
+- [Danilovgrad](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/danilovgrad-me12/) — 27 localitys
+- [Kolašin](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/kolasin-me13/) — 4 localitys
+- [Mojkovac](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/mojkovac-me14/) — 1 localitys
+- [Nikšic](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/niksic-me15/) — 10 localitys
+- [Plužine](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/pluzine-me16/) — 5 localitys
+- [Pljevlja](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/pljevlja-me17/) — 21 localitys
+- [Podgorica](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/podgorica-me18/) — 32 localitys
+- [Tivat](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/tivat-me19/) — 7 localitys
+- [Å avnik](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/a-avnik-me20/) — 15 localitys
+- [Žabljak](https://github.com/open-admin-data/montenegro-administrative-divisions/tree/main/divisions/zabljak-me21/) — 13 localitys
+
+## Per-Municipality Full Data
+
+- [Bar](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/bar-me01.txt)
+- [Ulcinj](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/ulcinj-me02.txt)
+- [Budva](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/budva-me03.txt)
+- [Cetinje](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/cetinje-me04.txt)
+- [Rožaje](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/rozaje-me05.txt)
+- [Plav](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/plav-me06.txt)
+- [Herceg Novi](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/herceg-novi-me07.txt)
+- [Kotor](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/kotor-me08.txt)
+- [Andrijevica](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/andrijevica-me09.txt)
+- [Berane](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/berane-me10.txt)
+- [Bijelo Polje](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/bijelo-polje-me11.txt)
+- [Danilovgrad](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/danilovgrad-me12.txt)
+- [Kolašin](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/kolasin-me13.txt)
+- [Mojkovac](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/mojkovac-me14.txt)
+- [Nikšic](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/niksic-me15.txt)
+- [Plužine](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/pluzine-me16.txt)
+- [Pljevlja](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/pljevlja-me17.txt)
+- [Podgorica](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/podgorica-me18.txt)
+- [Tivat](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/tivat-me19.txt)
+- [Å avnik](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/a-avnik-me20.txt)
+- [Žabljak](https://raw.githubusercontent.com/open-admin-data/montenegro-administrative-divisions/main/docs/llms-full/zabljak-me21.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (municipality), 2 (locality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Montenegro Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/montenegro-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

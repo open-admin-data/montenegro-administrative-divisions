@@ -1,0 +1,33 @@
+{
+  "id": "ME18",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Podgorica",
+    "en": "Podgorica",
+    "slug": "podgorica-me18"
+  },
+  "code": {
+    "id": "ME18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.498",
+    "lon": "19.347"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/podgorica-me18/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,144 @@
+# Danilovgrad — Montenegro Administrative Divisions
+
+> 27 localitys
+> Code: ME12
+> Coordinates: 42.594, 19.11
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Bare Å umanovića
+
+Code: ME12L014, Coordinates: 42.623, 19.073
+
+
+### Bobulja
+
+Code: ME12L027, Coordinates: 42.554, 19.163
+
+
+### Bogićevići
+
+Code: ME12L008, Coordinates: 42.578, 19.077
+
+
+### Ćurilac
+
+Code: ME12L004, Coordinates: 42.535, 19.118
+
+
+### Danilovgrad
+
+Code: ME12L002, Coordinates: 42.554, 19.146
+
+
+### Donje Selo
+
+Code: ME12L017, Coordinates: 42.544, 19.171
+
+
+### Donji Martinići
+
+Code: ME12L020, Coordinates: 42.539, 19.178
+
+
+### Donji Rsojevići
+
+Code: ME12L025, Coordinates: 42.6, 19.095
+
+
+### Frutak
+
+Code: ME12L010, Coordinates: 42.586, 19.06
+
+
+### Gorica
+
+Code: ME12L009, Coordinates: 42.563, 19.126
+
+
+### Grbe
+
+Code: ME12L013, Coordinates: 42.5, 19.196
+
+
+### Gruda
+
+Code: ME12L012, Coordinates: 42.517, 19.123
+
+
+### Jastreb
+
+Code: ME12L018, Coordinates: 42.535, 19.135
+
+
+### Kosić
+
+Code: ME12L026, Coordinates: 42.534, 19.154
+
+
+### Kujava
+
+Code: ME12L011, Coordinates: 42.606, 19.046
+
+
+### Lalevići
+
+Code: ME12L006, Coordinates: 42.565, 19.093
+
+
+### Lazarev Krst
+
+Code: ME12L019, Coordinates: 42.504, 19.095
+
+
+### Malenza
+
+Code: ME12L024, Coordinates: 42.496, 19.089
+
+
+### Mijokusovići
+
+Code: ME12L015, Coordinates: 42.63, 19.05
+
+
+### Orja Luka
+
+Code: ME12L001, Coordinates: 42.565, 19.077
+
+
+### Podglavica
+
+Code: ME12L007, Coordinates: 42.524, 19.176
+
+
+### Potkula
+
+Code: ME12L005, Coordinates: 42.571, 19.144
+
+
+### Rošca
+
+Code: ME12L003, Coordinates: 42.66, 19.011
+
+
+### Sekulići
+
+Code: ME12L022, Coordinates: 42.562, 19.12
+
+
+### Spuž
+
+Code: ME12L023, Coordinates: 42.508, 19.194
+
+
+### Viš
+
+Code: ME12L016, Coordinates: 42.613, 19.063
+
+
+### Vuđica
+
+Code: ME12L021, Coordinates: 42.575, 19.108
+
+

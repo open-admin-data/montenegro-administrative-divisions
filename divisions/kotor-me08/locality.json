@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ME08L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bijela",
+      "en": "Bijela",
+      "slug": "bijela-me08l004"
+    },
+    "code": {
+      "id": "ME08L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.453",
+      "lon": "18.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dobrota",
+      "en": "Dobrota",
+      "slug": "dobrota-me08l005"
+    },
+    "code": {
+      "id": "ME08L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.454",
+      "lon": "18.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Stoliv",
+      "en": "Donji Stoliv",
+      "slug": "donji-stoliv-me08l006"
+    },
+    "code": {
+      "id": "ME08L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.47",
+      "lon": "18.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lipci",
+      "en": "Lipci",
+      "slug": "lipci-me08l003"
+    },
+    "code": {
+      "id": "ME08L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.497",
+      "lon": "18.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Muo",
+      "en": "Muo",
+      "slug": "muo-me08l007"
+    },
+    "code": {
+      "id": "ME08L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.432",
+      "lon": "18.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Perast",
+      "en": "Perast",
+      "slug": "perast-me08l002"
+    },
+    "code": {
+      "id": "ME08L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.487",
+      "lon": "18.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Prcanj",
+      "en": "Prcanj",
+      "slug": "prcanj-me08l008"
+    },
+    "code": {
+      "id": "ME08L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.458",
+      "lon": "18.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Risan",
+      "en": "Risan",
+      "slug": "risan-me08l001"
+    },
+    "code": {
+      "id": "ME08L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.515",
+      "lon": "18.696"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

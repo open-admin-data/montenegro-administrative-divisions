@@ -1,0 +1,33 @@
+{
+  "id": "ME11",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bijelo Polje",
+    "en": "Bijelo Polje",
+    "slug": "bijelo-polje-me11"
+  },
+  "code": {
+    "id": "ME11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.024",
+    "lon": "19.74"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/bijelo-polje-me11/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME18L010",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Gornji Kokoti",
+    "en": "Gornji Kokoti",
+    "slug": "gornji-kokoti-me18l010"
+  },
+  "code": {
+    "id": "ME18L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.398",
+    "lon": "19.176"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,44 @@
+# Tivat — Montenegro Administrative Divisions
+
+> 7 localitys
+> Code: ME19
+> Coordinates: 42.43, 18.717
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Baošići
+
+Code: ME19L006, Coordinates: 42.443, 18.63
+
+
+### Donja Lastva
+
+Code: ME19L004, Coordinates: 42.443, 18.689
+
+
+### Kamenari
+
+Code: ME19L007, Coordinates: 42.467, 18.673
+
+
+### Lepetani
+
+Code: ME19L001, Coordinates: 42.465, 18.686
+
+
+### Milovići
+
+Code: ME19L005, Coordinates: 42.4, 18.673
+
+
+### Mrđevac
+
+Code: ME19L003, Coordinates: 42.42, 18.718
+
+
+### Tivat
+
+Code: ME19L002, Coordinates: 42.436, 18.696
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "ME21L009",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Crna Gora",
+    "en": "Crna Gora",
+    "slug": "crna-gora-me21l009"
+  },
+  "code": {
+    "id": "ME21L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME21",
+    "level": 1,
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.216",
+    "lon": "19.005"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME18L011",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Vranjina",
+    "en": "Vranjina",
+    "slug": "vranjina-me18l011"
+  },
+  "code": {
+    "id": "ME18L011",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.278",
+    "lon": "19.134"
+  },
+  "metadata": {},
+  "source": {}
+}

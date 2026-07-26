@@ -1,0 +1,169 @@
+# Podgorica — Montenegro Administrative Divisions
+
+> 32 localitys
+> Code: ME18
+> Coordinates: 42.498, 19.347
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Balođi
+
+Code: ME18L022, Coordinates: 42.46, 19.136
+
+
+### Beri
+
+Code: ME18L008, Coordinates: 42.433, 19.184
+
+
+### Bigor
+
+Code: ME18L007, Coordinates: 42.399, 19.132
+
+
+### Bijelo Polje
+
+Code: ME18L006, Coordinates: 42.303, 19.198
+
+
+### Biođe
+
+Code: ME18L001, Coordinates: 42.513, 19.351
+
+
+### Bistrice
+
+Code: ME18L016, Coordinates: 42.307, 19.185
+
+
+### Bobija
+
+Code: ME18L013, Coordinates: 42.348, 19.142
+
+
+### Botun
+
+Code: ME18L014, Coordinates: 42.385, 19.2
+
+
+### Buronji
+
+Code: ME18L005, Coordinates: 42.431, 19.102
+
+
+### Crvena Paprat
+
+Code: ME18L015, Coordinates: 42.469, 19.114
+
+
+### Daljam
+
+Code: ME18L003, Coordinates: 42.487, 19.176
+
+
+### Dinosa
+
+Code: ME18L031, Coordinates: 42.419, 19.339
+
+
+### Dodoši
+
+Code: ME18L028, Coordinates: 42.329, 19.136
+
+
+### Donji Kokoti
+
+Code: ME18L002, Coordinates: 42.401, 19.197
+
+
+### Farmaci
+
+Code: ME18L026, Coordinates: 42.414, 19.192
+
+
+### Goljemadi
+
+Code: ME18L017, Coordinates: 42.387, 19.149
+
+
+### Goricani
+
+Code: ME18L032, Coordinates: 42.332, 19.212
+
+
+### Gornji Kokoti
+
+Code: ME18L010, Coordinates: 42.398, 19.176
+
+
+### Grbavci
+
+Code: ME18L025, Coordinates: 42.367, 19.189
+
+
+### Kurilo
+
+Code: ME18L009, Coordinates: 42.298, 19.182
+
+
+### Lekići
+
+Code: ME18L024, Coordinates: 42.389, 19.189
+
+
+### Liješnje
+
+Code: ME18L023, Coordinates: 42.404, 19.147
+
+
+### Mataguži
+
+Code: ME18L021, Coordinates: 42.324, 19.273
+
+
+### Mojanovići
+
+Code: ME18L020, Coordinates: 42.342, 19.221
+
+
+### Pikalja
+
+Code: ME18L027, Coordinates: 42.405, 19.379
+
+
+### Ponari
+
+Code: ME18L018, Coordinates: 42.317, 19.183
+
+
+### Progonovići
+
+Code: ME18L030, Coordinates: 42.431, 19.069
+
+
+### Stijena
+
+Code: ME18L029, Coordinates: 42.519, 19.258
+
+
+### Tuzi
+
+Code: ME18L019, Coordinates: 42.366, 19.331
+
+
+### Ubli
+
+Code: ME18L004, Coordinates: 42.584, 19.257
+
+
+### Vranj
+
+Code: ME18L012, Coordinates: 42.326, 19.298
+
+
+### Vranjina
+
+Code: ME18L011, Coordinates: 42.278, 19.134
+
+

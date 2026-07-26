@@ -1,0 +1,45 @@
+{
+  "id": "ME17L011",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Å ljuke",
+    "en": "Å ljuke",
+    "slug": "a-ljuke-me17l011"
+  },
+  "code": {
+    "id": "ME17L011",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.361",
+    "lon": "19.128"
+  },
+  "metadata": {},
+  "source": {}
+}

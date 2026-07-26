@@ -1,0 +1,45 @@
+{
+  "id": "ME03L002",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Sveti Stefan",
+    "en": "Sveti Stefan",
+    "slug": "sveti-stefan-me03l002"
+  },
+  "code": {
+    "id": "ME03L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME03",
+    "level": 1,
+    "name": {
+      "local": "Budva",
+      "en": "Budva",
+      "slug": "budva-me03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.256",
+    "lon": "18.891"
+  },
+  "metadata": {},
+  "source": {}
+}

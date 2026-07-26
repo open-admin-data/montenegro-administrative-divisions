@@ -1,0 +1,45 @@
+{
+  "id": "ME04L010",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Å titari",
+    "en": "Å titari",
+    "slug": "a-titari-me04l010"
+  },
+  "code": {
+    "id": "ME04L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME04",
+    "level": 1,
+    "name": {
+      "local": "Cetinje",
+      "en": "Cetinje",
+      "slug": "cetinje-me04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.441",
+    "lon": "19.02"
+  },
+  "metadata": {},
+  "source": {}
+}

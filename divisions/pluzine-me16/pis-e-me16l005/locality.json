@@ -1,0 +1,45 @@
+{
+  "id": "ME16L005",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Pišđe",
+    "en": "Pišđe",
+    "slug": "pis-e-me16l005"
+  },
+  "code": {
+    "id": "ME16L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME16",
+    "level": 1,
+    "name": {
+      "local": "Plužine",
+      "en": "Plužine",
+      "slug": "pluzine-me16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.157",
+    "lon": "18.906"
+  },
+  "metadata": {},
+  "source": {}
+}

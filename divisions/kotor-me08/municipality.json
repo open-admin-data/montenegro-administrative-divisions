@@ -1,0 +1,33 @@
+{
+  "id": "ME08",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Kotor",
+    "en": "Kotor",
+    "slug": "kotor-me08"
+  },
+  "code": {
+    "id": "ME08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.576",
+    "lon": "18.619"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/kotor-me08/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME20L002",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Dubrovsko",
+    "en": "Dubrovsko",
+    "slug": "dubrovsko-me20l002"
+  },
+  "code": {
+    "id": "ME20L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.009",
+    "lon": "18.983"
+  },
+  "metadata": {},
+  "source": {}
+}

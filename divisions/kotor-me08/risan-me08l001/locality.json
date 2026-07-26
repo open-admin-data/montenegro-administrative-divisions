@@ -1,0 +1,45 @@
+{
+  "id": "ME08L001",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Risan",
+    "en": "Risan",
+    "slug": "risan-me08l001"
+  },
+  "code": {
+    "id": "ME08L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME08",
+    "level": 1,
+    "name": {
+      "local": "Kotor",
+      "en": "Kotor",
+      "slug": "kotor-me08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.515",
+    "lon": "18.696"
+  },
+  "metadata": {},
+  "source": {}
+}

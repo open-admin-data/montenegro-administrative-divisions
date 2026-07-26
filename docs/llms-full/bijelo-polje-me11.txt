@@ -1,0 +1,14 @@
+# Bijelo Polje — Montenegro Administrative Divisions
+
+> 1 localitys
+> Code: ME11
+> Coordinates: 43.024, 19.74
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Barice
+
+Code: ME11L001, Coordinates: 43.088, 19.485
+
+

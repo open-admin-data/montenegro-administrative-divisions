@@ -1,0 +1,84 @@
+# Å avnik — Montenegro Administrative Divisions
+
+> 15 localitys
+> Code: ME20
+> Coordinates: 42.976, 19.099
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Å avnik
+
+Code: ME20L012, Coordinates: 42.956, 19.097
+
+
+### Dobra Sela
+
+Code: ME20L011, Coordinates: 42.965, 19.109
+
+
+### Donja Bijela
+
+Code: ME20L013, Coordinates: 42.914, 19.129
+
+
+### Donja Bukovica
+
+Code: ME20L003, Coordinates: 43.023, 19.158
+
+
+### Dubrovsko
+
+Code: ME20L002, Coordinates: 43.009, 18.983
+
+
+### Duži
+
+Code: ME20L001, Coordinates: 42.977, 19.025
+
+
+### Godijelji
+
+Code: ME20L010, Coordinates: 42.996, 19.085
+
+
+### Gornja Bukovica
+
+Code: ME20L005, Coordinates: 43.037, 19.138
+
+
+### Komarnica
+
+Code: ME20L004, Coordinates: 43.006, 19.059
+
+
+### Malinsko
+
+Code: ME20L015, Coordinates: 42.941, 19.163
+
+
+### Miloševići
+
+Code: ME20L008, Coordinates: 42.918, 19.11
+
+
+### Mokro
+
+Code: ME20L009, Coordinates: 42.933, 19.065
+
+
+### Pošćenje
+
+Code: ME20L006, Coordinates: 42.974, 19.066
+
+
+### Provalija
+
+Code: ME20L014, Coordinates: 43.064, 19.114
+
+
+### Strug
+
+Code: ME20L007, Coordinates: 42.925, 19.197
+
+

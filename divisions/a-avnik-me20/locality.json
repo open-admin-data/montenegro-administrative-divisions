@@ -1,0 +1,677 @@
+[
+  {
+    "id": "ME20L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20l012"
+    },
+    "code": {
+      "id": "ME20L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.956",
+      "lon": "19.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dobra Sela",
+      "en": "Dobra Sela",
+      "slug": "dobra-sela-me20l011"
+    },
+    "code": {
+      "id": "ME20L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.965",
+      "lon": "19.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donja Bijela",
+      "en": "Donja Bijela",
+      "slug": "donja-bijela-me20l013"
+    },
+    "code": {
+      "id": "ME20L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.914",
+      "lon": "19.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donja Bukovica",
+      "en": "Donja Bukovica",
+      "slug": "donja-bukovica-me20l003"
+    },
+    "code": {
+      "id": "ME20L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.023",
+      "lon": "19.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dubrovsko",
+      "en": "Dubrovsko",
+      "slug": "dubrovsko-me20l002"
+    },
+    "code": {
+      "id": "ME20L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.009",
+      "lon": "18.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Duži",
+      "en": "Duži",
+      "slug": "duzi-me20l001"
+    },
+    "code": {
+      "id": "ME20L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.977",
+      "lon": "19.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Godijelji",
+      "en": "Godijelji",
+      "slug": "godijelji-me20l010"
+    },
+    "code": {
+      "id": "ME20L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.996",
+      "lon": "19.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gornja Bukovica",
+      "en": "Gornja Bukovica",
+      "slug": "gornja-bukovica-me20l005"
+    },
+    "code": {
+      "id": "ME20L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.037",
+      "lon": "19.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Komarnica",
+      "en": "Komarnica",
+      "slug": "komarnica-me20l004"
+    },
+    "code": {
+      "id": "ME20L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.006",
+      "lon": "19.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Malinsko",
+      "en": "Malinsko",
+      "slug": "malinsko-me20l015"
+    },
+    "code": {
+      "id": "ME20L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.941",
+      "lon": "19.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Miloševići",
+      "en": "Miloševići",
+      "slug": "milosevici-me20l008"
+    },
+    "code": {
+      "id": "ME20L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.918",
+      "lon": "19.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mokro",
+      "en": "Mokro",
+      "slug": "mokro-me20l009"
+    },
+    "code": {
+      "id": "ME20L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.933",
+      "lon": "19.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pošćenje",
+      "en": "Pošćenje",
+      "slug": "poscenje-me20l006"
+    },
+    "code": {
+      "id": "ME20L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.974",
+      "lon": "19.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Provalija",
+      "en": "Provalija",
+      "slug": "provalija-me20l014"
+    },
+    "code": {
+      "id": "ME20L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.064",
+      "lon": "19.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Strug",
+      "en": "Strug",
+      "slug": "strug-me20l007"
+    },
+    "code": {
+      "id": "ME20L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.925",
+      "lon": "19.197"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

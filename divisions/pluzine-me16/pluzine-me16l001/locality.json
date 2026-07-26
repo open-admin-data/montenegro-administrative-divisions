@@ -1,0 +1,45 @@
+{
+  "id": "ME16L001",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Plužine",
+    "en": "Plužine",
+    "slug": "pluzine-me16l001"
+  },
+  "code": {
+    "id": "ME16L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME16",
+    "level": 1,
+    "name": {
+      "local": "Plužine",
+      "en": "Plužine",
+      "slug": "pluzine-me16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.153",
+    "lon": "18.839"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME21L008",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Podgora",
+    "en": "Podgora",
+    "slug": "podgora-me21l008"
+  },
+  "code": {
+    "id": "ME21L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME21",
+    "level": 1,
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.199",
+    "lon": "19.154"
+  },
+  "metadata": {},
+  "source": {}
+}

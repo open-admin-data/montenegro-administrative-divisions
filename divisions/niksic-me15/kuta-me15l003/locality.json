@@ -1,0 +1,45 @@
+{
+  "id": "ME15L003",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Kuta",
+    "en": "Kuta",
+    "slug": "kuta-me15l003"
+  },
+  "code": {
+    "id": "ME15L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME15",
+    "level": 1,
+    "name": {
+      "local": "Nikšic",
+      "en": "Nikšic",
+      "slug": "niksic-me15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.741",
+    "lon": "19.119"
+  },
+  "metadata": {},
+  "source": {}
+}

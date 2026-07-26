@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ME02L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ulcinj",
+      "en": "Ulcinj",
+      "slug": "ulcinj-me02l001"
+    },
+    "code": {
+      "id": "ME02L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME02",
+      "level": 1,
+      "name": {
+        "local": "Ulcinj",
+        "en": "Ulcinj",
+        "slug": "ulcinj-me02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME02",
+        "level": 1,
+        "name": {
+          "local": "Ulcinj",
+          "en": "Ulcinj",
+          "slug": "ulcinj-me02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.929",
+      "lon": "19.224"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

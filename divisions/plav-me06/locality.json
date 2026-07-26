@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ME06L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Prnjavor",
+      "en": "Prnjavor",
+      "slug": "prnjavor-me06l001"
+    },
+    "code": {
+      "id": "ME06L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME06",
+      "level": 1,
+      "name": {
+        "local": "Plav",
+        "en": "Plav",
+        "slug": "plav-me06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME06",
+        "level": 1,
+        "name": {
+          "local": "Plav",
+          "en": "Plav",
+          "slug": "plav-me06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.598",
+      "lon": "19.951"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

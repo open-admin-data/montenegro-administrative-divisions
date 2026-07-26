@@ -1,0 +1,45 @@
+{
+  "id": "ME20L014",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Provalija",
+    "en": "Provalija",
+    "slug": "provalija-me20l014"
+  },
+  "code": {
+    "id": "ME20L014",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.064",
+    "lon": "19.114"
+  },
+  "metadata": {},
+  "source": {}
+}

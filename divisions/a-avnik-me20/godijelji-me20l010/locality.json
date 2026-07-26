@@ -1,0 +1,45 @@
+{
+  "id": "ME20L010",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Godijelji",
+    "en": "Godijelji",
+    "slug": "godijelji-me20l010"
+  },
+  "code": {
+    "id": "ME20L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.996",
+    "lon": "19.085"
+  },
+  "metadata": {},
+  "source": {}
+}

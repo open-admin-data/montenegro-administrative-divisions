@@ -1,0 +1,45 @@
+{
+  "id": "ME12L014",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Bare Å umanovića",
+    "en": "Bare Å umanovića",
+    "slug": "bare-a-umanovica-me12l014"
+  },
+  "code": {
+    "id": "ME12L014",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME12",
+    "level": 1,
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.623",
+    "lon": "19.073"
+  },
+  "metadata": {},
+  "source": {}
+}

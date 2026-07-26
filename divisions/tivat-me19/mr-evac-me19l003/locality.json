@@ -1,0 +1,45 @@
+{
+  "id": "ME19L003",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mrđevac",
+    "en": "Mrđevac",
+    "slug": "mr-evac-me19l003"
+  },
+  "code": {
+    "id": "ME19L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME19",
+    "level": 1,
+    "name": {
+      "local": "Tivat",
+      "en": "Tivat",
+      "slug": "tivat-me19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.42",
+    "lon": "18.718"
+  },
+  "metadata": {},
+  "source": {}
+}

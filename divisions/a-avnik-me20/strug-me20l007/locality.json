@@ -1,0 +1,45 @@
+{
+  "id": "ME20L007",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Strug",
+    "en": "Strug",
+    "slug": "strug-me20l007"
+  },
+  "code": {
+    "id": "ME20L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.925",
+    "lon": "19.197"
+  },
+  "metadata": {},
+  "source": {}
+}

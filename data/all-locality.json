@@ -1,0 +1,8057 @@
+[
+  {
+    "id": "ME18L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Biođe",
+      "en": "Biođe",
+      "slug": "bio-e-me18l001"
+    },
+    "code": {
+      "id": "ME18L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.513",
+      "lon": "19.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21l001"
+    },
+    "code": {
+      "id": "ME21L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.154",
+      "lon": "19.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Orja Luka",
+      "en": "Orja Luka",
+      "slug": "orja-luka-me12l001"
+    },
+    "code": {
+      "id": "ME12L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.565",
+      "lon": "19.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rijeka Crnojevića",
+      "en": "Rijeka Crnojevića",
+      "slug": "rijeka-crnojevica-me04l001"
+    },
+    "code": {
+      "id": "ME04L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.356",
+      "lon": "19.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Stari Bar",
+      "en": "Stari Bar",
+      "slug": "stari-bar-me01l001"
+    },
+    "code": {
+      "id": "ME01L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.09",
+      "lon": "19.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME13L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KolaÂµin",
+      "en": "KolaÂµin",
+      "slug": "kolaa-in-me13l001"
+    },
+    "code": {
+      "id": "ME13L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.822",
+      "lon": "19.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12l002"
+    },
+    "code": {
+      "id": "ME12L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.554",
+      "lon": "19.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Budva",
+      "en": "Budva",
+      "slug": "budva-me03l001"
+    },
+    "code": {
+      "id": "ME03L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.286",
+      "lon": "18.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Risan",
+      "en": "Risan",
+      "slug": "risan-me08l001"
+    },
+    "code": {
+      "id": "ME08L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.515",
+      "lon": "18.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME07L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Herceg-Novi",
+      "en": "Herceg-Novi",
+      "slug": "herceg-novi-me07l001"
+    },
+    "code": {
+      "id": "ME07L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME07",
+      "level": 1,
+      "name": {
+        "local": "Herceg Novi",
+        "en": "Herceg Novi",
+        "slug": "herceg-novi-me07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME07",
+        "level": 1,
+        "name": {
+          "local": "Herceg Novi",
+          "en": "Herceg Novi",
+          "slug": "herceg-novi-me07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.453",
+      "lon": "18.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bar",
+      "en": "Bar",
+      "slug": "bar-me01l002"
+    },
+    "code": {
+      "id": "ME01L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.093",
+      "lon": "19.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Nikšić",
+      "en": "Nikšić",
+      "slug": "niksic-me15l001"
+    },
+    "code": {
+      "id": "ME15L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.773",
+      "lon": "18.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Plužine",
+      "en": "Plužine",
+      "slug": "pluzine-me16l001"
+    },
+    "code": {
+      "id": "ME16L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.153",
+      "lon": "18.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Perast",
+      "en": "Perast",
+      "slug": "perast-me08l002"
+    },
+    "code": {
+      "id": "ME08L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.487",
+      "lon": "18.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sveti Stefan",
+      "en": "Sveti Stefan",
+      "slug": "sveti-stefan-me03l002"
+    },
+    "code": {
+      "id": "ME03L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.256",
+      "lon": "18.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME19L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lepetani",
+      "en": "Lepetani",
+      "slug": "lepetani-me19l001"
+    },
+    "code": {
+      "id": "ME19L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME19",
+        "level": 1,
+        "name": {
+          "local": "Tivat",
+          "en": "Tivat",
+          "slug": "tivat-me19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.465",
+      "lon": "18.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME19L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Tivat",
+      "en": "Tivat",
+      "slug": "tivat-me19l002"
+    },
+    "code": {
+      "id": "ME19L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME19",
+        "level": 1,
+        "name": {
+          "local": "Tivat",
+          "en": "Tivat",
+          "slug": "tivat-me19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.436",
+      "lon": "18.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME14L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mojkovac",
+      "en": "Mojkovac",
+      "slug": "mojkovac-me14l001"
+    },
+    "code": {
+      "id": "ME14L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME14",
+      "level": 1,
+      "name": {
+        "local": "Mojkovac",
+        "en": "Mojkovac",
+        "slug": "mojkovac-me14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME14",
+        "level": 1,
+        "name": {
+          "local": "Mojkovac",
+          "en": "Mojkovac",
+          "slug": "mojkovac-me14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.96",
+      "lon": "19.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Beđići",
+      "en": "Beđići",
+      "slug": "be-ici-me03l003"
+    },
+    "code": {
+      "id": "ME03L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.284",
+      "lon": "18.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME07L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Igalo",
+      "en": "Igalo",
+      "slug": "igalo-me07l002"
+    },
+    "code": {
+      "id": "ME07L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME07",
+      "level": 1,
+      "name": {
+        "local": "Herceg Novi",
+        "en": "Herceg Novi",
+        "slug": "herceg-novi-me07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME07",
+        "level": 1,
+        "name": {
+          "local": "Herceg Novi",
+          "en": "Herceg Novi",
+          "slug": "herceg-novi-me07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.46",
+      "lon": "18.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kotor",
+      "en": "Kotor",
+      "slug": "kotor-me04l002"
+    },
+    "code": {
+      "id": "ME04L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.421",
+      "lon": "18.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rošca",
+      "en": "Rošca",
+      "slug": "rosca-me12l003"
+    },
+    "code": {
+      "id": "ME12L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.66",
+      "lon": "19.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Palež",
+      "en": "Palež",
+      "slug": "palez-me21l002"
+    },
+    "code": {
+      "id": "ME21L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.18",
+      "lon": "19.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Otođići",
+      "en": "Otođići",
+      "slug": "oto-ici-me01l003"
+    },
+    "code": {
+      "id": "ME01L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.256",
+      "lon": "18.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ninkovići",
+      "en": "Ninkovići",
+      "slug": "ninkovici-me21l003"
+    },
+    "code": {
+      "id": "ME21L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.18",
+      "lon": "19.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME19L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mrđevac",
+      "en": "Mrđevac",
+      "slug": "mr-evac-me19l003"
+    },
+    "code": {
+      "id": "ME19L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME19",
+        "level": 1,
+        "name": {
+          "local": "Tivat",
+          "en": "Tivat",
+          "slug": "tivat-me19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.42",
+      "lon": "18.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Duži",
+      "en": "Duži",
+      "slug": "duzi-me20l001"
+    },
+    "code": {
+      "id": "ME20L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.977",
+      "lon": "19.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ã�urÄ‘evića Tara",
+      "en": "Ã�urÄ‘evića Tara",
+      "slug": "a-ura-evica-tara-me17l001"
+    },
+    "code": {
+      "id": "ME17L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.159",
+      "lon": "19.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dupilo",
+      "en": "Dupilo",
+      "slug": "dupilo-me01l004"
+    },
+    "code": {
+      "id": "ME01L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.259",
+      "lon": "19.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Duđice",
+      "en": "Duđice",
+      "slug": "du-ice-me15l002"
+    },
+    "code": {
+      "id": "ME15L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.715",
+      "lon": "19.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dubrovsko",
+      "en": "Dubrovsko",
+      "slug": "dubrovsko-me20l002"
+    },
+    "code": {
+      "id": "ME20L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.009",
+      "lon": "18.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Kokoti",
+      "en": "Donji Kokoti",
+      "slug": "donji-kokoti-me18l002"
+    },
+    "code": {
+      "id": "ME18L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.401",
+      "lon": "19.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME19L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donja Lastva",
+      "en": "Donja Lastva",
+      "slug": "donja-lastva-me19l004"
+    },
+    "code": {
+      "id": "ME19L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME19",
+        "level": 1,
+        "name": {
+          "local": "Tivat",
+          "en": "Tivat",
+          "slug": "tivat-me19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.443",
+      "lon": "18.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donja Bukovica",
+      "en": "Donja Bukovica",
+      "slug": "donja-bukovica-me20l003"
+    },
+    "code": {
+      "id": "ME20L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.023",
+      "lon": "19.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dobrsko Selo",
+      "en": "Dobrsko Selo",
+      "slug": "dobrsko-selo-me04l003"
+    },
+    "code": {
+      "id": "ME04L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.379",
+      "lon": "18.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Daljam",
+      "en": "Daljam",
+      "slug": "daljam-me18l003"
+    },
+    "code": {
+      "id": "ME18L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.487",
+      "lon": "19.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ćurilac",
+      "en": "Ćurilac",
+      "slug": "curilac-me12l004"
+    },
+    "code": {
+      "id": "ME12L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.535",
+      "lon": "19.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ubli",
+      "en": "Ubli",
+      "slug": "ubli-me18l004"
+    },
+    "code": {
+      "id": "ME18L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.584",
+      "lon": "19.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Trnovice",
+      "en": "Trnovice",
+      "slug": "trnovice-me17l002"
+    },
+    "code": {
+      "id": "ME17L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.354",
+      "lon": "19.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Buronji",
+      "en": "Buronji",
+      "slug": "buronji-me18l005"
+    },
+    "code": {
+      "id": "ME18L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.431",
+      "lon": "19.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bijelo Polje",
+      "en": "Bijelo Polje",
+      "slug": "bijelo-polje-me18l006"
+    },
+    "code": {
+      "id": "ME18L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.303",
+      "lon": "19.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bigor",
+      "en": "Bigor",
+      "slug": "bigor-me18l007"
+    },
+    "code": {
+      "id": "ME18L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.399",
+      "lon": "19.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bezuje",
+      "en": "Bezuje",
+      "slug": "bezuje-me16l002"
+    },
+    "code": {
+      "id": "ME16L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.052",
+      "lon": "18.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Beri",
+      "en": "Beri",
+      "slug": "beri-me18l008"
+    },
+    "code": {
+      "id": "ME18L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.433",
+      "lon": "19.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Komarnica",
+      "en": "Komarnica",
+      "slug": "komarnica-me20l004"
+    },
+    "code": {
+      "id": "ME20L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.006",
+      "lon": "19.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kukavice",
+      "en": "Kukavice",
+      "slug": "kukavice-me17l003"
+    },
+    "code": {
+      "id": "ME17L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.5",
+      "lon": "19.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "RaÄ‘evići",
+      "en": "RaÄ‘evići",
+      "slug": "raa-evici-me17l004"
+    },
+    "code": {
+      "id": "ME17L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.444",
+      "lon": "19.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Novakovići",
+      "en": "Novakovići",
+      "slug": "novakovici-me21l004"
+    },
+    "code": {
+      "id": "ME21L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.087",
+      "lon": "19.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Njeguši",
+      "en": "Njeguši",
+      "slug": "njegusi-me04l004"
+    },
+    "code": {
+      "id": "ME04L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.434",
+      "lon": "18.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "NjegovuÄ‘a",
+      "en": "NjegovuÄ‘a",
+      "slug": "njegovua-a-me21l005"
+    },
+    "code": {
+      "id": "ME21L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.123",
+      "lon": "19.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kuta",
+      "en": "Kuta",
+      "slug": "kuta-me15l003"
+    },
+    "code": {
+      "id": "ME15L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.741",
+      "lon": "19.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kurilo",
+      "en": "Kurilo",
+      "slug": "kurilo-me18l009"
+    },
+    "code": {
+      "id": "ME18L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.298",
+      "lon": "19.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gornji Kokoti",
+      "en": "Gornji Kokoti",
+      "slug": "gornji-kokoti-me18l010"
+    },
+    "code": {
+      "id": "ME18L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.398",
+      "lon": "19.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vranjina",
+      "en": "Vranjina",
+      "slug": "vranjina-me18l011"
+    },
+    "code": {
+      "id": "ME18L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.278",
+      "lon": "19.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vranj",
+      "en": "Vranj",
+      "slug": "vranj-me18l012"
+    },
+    "code": {
+      "id": "ME18L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.326",
+      "lon": "19.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ã�enaši",
+      "en": "Ã�enaši",
+      "slug": "a-enasi-me03l004"
+    },
+    "code": {
+      "id": "ME03L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.256",
+      "lon": "18.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å umanovac",
+      "en": "Å umanovac",
+      "slug": "a-umanovac-me21l006"
+    },
+    "code": {
+      "id": "ME21L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.155",
+      "lon": "19.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Virak",
+      "en": "Virak",
+      "slug": "virak-me21l007"
+    },
+    "code": {
+      "id": "ME21L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.118",
+      "lon": "19.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Potkula",
+      "en": "Potkula",
+      "slug": "potkula-me12l005"
+    },
+    "code": {
+      "id": "ME12L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.571",
+      "lon": "19.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lalevići",
+      "en": "Lalevići",
+      "slug": "lalevici-me12l006"
+    },
+    "code": {
+      "id": "ME12L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.565",
+      "lon": "19.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kovađevići",
+      "en": "Kovađevići",
+      "slug": "kova-evici-me17l005"
+    },
+    "code": {
+      "id": "ME17L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.473",
+      "lon": "19.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gornja Bukovica",
+      "en": "Gornja Bukovica",
+      "slug": "gornja-bukovica-me20l005"
+    },
+    "code": {
+      "id": "ME20L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.037",
+      "lon": "19.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Zagrad",
+      "en": "Zagrad",
+      "slug": "zagrad-me15l004"
+    },
+    "code": {
+      "id": "ME15L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.75",
+      "lon": "19.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rvaši",
+      "en": "Rvaši",
+      "slug": "rvasi-me04l005"
+    },
+    "code": {
+      "id": "ME04L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.371",
+      "lon": "19.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pošćenje",
+      "en": "Pošćenje",
+      "slug": "poscenje-me20l006"
+    },
+    "code": {
+      "id": "ME20L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.974",
+      "lon": "19.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Podgora",
+      "en": "Podgora",
+      "slug": "podgora-me21l008"
+    },
+    "code": {
+      "id": "ME21L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.199",
+      "lon": "19.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Podglavica",
+      "en": "Podglavica",
+      "slug": "podglavica-me12l007"
+    },
+    "code": {
+      "id": "ME12L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.524",
+      "lon": "19.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Crna Gora",
+      "en": "Crna Gora",
+      "slug": "crna-gora-me21l009"
+    },
+    "code": {
+      "id": "ME21L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.216",
+      "lon": "19.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Čestin",
+      "en": "Čestin",
+      "slug": "cestin-me17l006"
+    },
+    "code": {
+      "id": "ME17L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.418",
+      "lon": "19.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bogićevići",
+      "en": "Bogićevići",
+      "slug": "bogicevici-me12l008"
+    },
+    "code": {
+      "id": "ME12L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.578",
+      "lon": "19.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bobovo",
+      "en": "Bobovo",
+      "slug": "bobovo-me17l007"
+    },
+    "code": {
+      "id": "ME17L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.271",
+      "lon": "19.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bobija",
+      "en": "Bobija",
+      "slug": "bobija-me18l013"
+    },
+    "code": {
+      "id": "ME18L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.348",
+      "lon": "19.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ceklin",
+      "en": "Ceklin",
+      "slug": "ceklin-me04l006"
+    },
+    "code": {
+      "id": "ME04L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.358",
+      "lon": "18.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Potkovađ",
+      "en": "Potkovađ",
+      "slug": "potkova-me17l008"
+    },
+    "code": {
+      "id": "ME17L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.464",
+      "lon": "19.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lijeska",
+      "en": "Lijeska",
+      "slug": "lijeska-me17l009"
+    },
+    "code": {
+      "id": "ME17L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.221",
+      "lon": "19.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Morakovo",
+      "en": "Morakovo",
+      "slug": "morakovo-me15l005"
+    },
+    "code": {
+      "id": "ME15L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.711",
+      "lon": "19.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gorica",
+      "en": "Gorica",
+      "slug": "gorica-me12l009"
+    },
+    "code": {
+      "id": "ME12L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.563",
+      "lon": "19.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Frutak",
+      "en": "Frutak",
+      "slug": "frutak-me12l010"
+    },
+    "code": {
+      "id": "ME12L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.586",
+      "lon": "19.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME13L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Selišta",
+      "en": "Selišta",
+      "slug": "selista-me13l002"
+    },
+    "code": {
+      "id": "ME13L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.735",
+      "lon": "19.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Virpazar",
+      "en": "Virpazar",
+      "slug": "virpazar-me01l005"
+    },
+    "code": {
+      "id": "ME01L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.246",
+      "lon": "19.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sutomore",
+      "en": "Sutomore",
+      "slug": "sutomore-me01l006"
+    },
+    "code": {
+      "id": "ME01L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.143",
+      "lon": "19.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å ula",
+      "en": "Å ula",
+      "slug": "a-ula-me17l010"
+    },
+    "code": {
+      "id": "ME17L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.385",
+      "lon": "19.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Strug",
+      "en": "Strug",
+      "slug": "strug-me20l007"
+    },
+    "code": {
+      "id": "ME20L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.925",
+      "lon": "19.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sotonići",
+      "en": "Sotonići",
+      "slug": "sotonici-me01l007"
+    },
+    "code": {
+      "id": "ME01L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.234",
+      "lon": "19.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å ljuke",
+      "en": "Å ljuke",
+      "slug": "a-ljuke-me17l011"
+    },
+    "code": {
+      "id": "ME17L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.361",
+      "lon": "19.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å ljivansko",
+      "en": "Å ljivansko",
+      "slug": "a-ljivansko-me21l010"
+    },
+    "code": {
+      "id": "ME21L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.128",
+      "lon": "19.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME19L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Milovići",
+      "en": "Milovići",
+      "slug": "milovici-me19l005"
+    },
+    "code": {
+      "id": "ME19L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME19",
+        "level": 1,
+        "name": {
+          "local": "Tivat",
+          "en": "Tivat",
+          "slug": "tivat-me19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.4",
+      "lon": "18.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Miloševići",
+      "en": "Miloševići",
+      "slug": "milosevici-me20l008"
+    },
+    "code": {
+      "id": "ME20L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.918",
+      "lon": "19.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Milođani",
+      "en": "Milođani",
+      "slug": "milo-ani-me15l006"
+    },
+    "code": {
+      "id": "ME15L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.829",
+      "lon": "18.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Liverovići",
+      "en": "Liverovići",
+      "slug": "liverovici-me15l007"
+    },
+    "code": {
+      "id": "ME15L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.742",
+      "lon": "19.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kujava",
+      "en": "Kujava",
+      "slug": "kujava-me12l011"
+    },
+    "code": {
+      "id": "ME12L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.606",
+      "lon": "19.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gruda",
+      "en": "Gruda",
+      "slug": "gruda-me12l012"
+    },
+    "code": {
+      "id": "ME12L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.517",
+      "lon": "19.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Grbe",
+      "en": "Grbe",
+      "slug": "grbe-me12l013"
+    },
+    "code": {
+      "id": "ME12L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.5",
+      "lon": "19.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Botun",
+      "en": "Botun",
+      "slug": "botun-me18l014"
+    },
+    "code": {
+      "id": "ME18L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.385",
+      "lon": "19.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Boriđje",
+      "en": "Boriđje",
+      "slug": "bori-je-me16l003"
+    },
+    "code": {
+      "id": "ME16L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.134",
+      "lon": "18.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME11L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Barice",
+      "en": "Barice",
+      "slug": "barice-me11l001"
+    },
+    "code": {
+      "id": "ME11L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME11",
+      "level": 1,
+      "name": {
+        "local": "Bijelo Polje",
+        "en": "Bijelo Polje",
+        "slug": "bijelo-polje-me11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME11",
+        "level": 1,
+        "name": {
+          "local": "Bijelo Polje",
+          "en": "Bijelo Polje",
+          "slug": "bijelo-polje-me11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.088",
+      "lon": "19.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bare Å umanovića",
+      "en": "Bare Å umanovića",
+      "slug": "bare-a-umanovica-me12l014"
+    },
+    "code": {
+      "id": "ME12L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.623",
+      "lon": "19.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME19L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Baošići",
+      "en": "Baošići",
+      "slug": "baosici-me19l006"
+    },
+    "code": {
+      "id": "ME19L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME19",
+        "level": 1,
+        "name": {
+          "local": "Tivat",
+          "en": "Tivat",
+          "slug": "tivat-me19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.443",
+      "lon": "18.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kosanica",
+      "en": "Kosanica",
+      "slug": "kosanica-me17l012"
+    },
+    "code": {
+      "id": "ME17L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.205",
+      "lon": "19.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rasova",
+      "en": "Rasova",
+      "slug": "rasova-me17l013"
+    },
+    "code": {
+      "id": "ME17L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.148",
+      "lon": "19.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Crvena Paprat",
+      "en": "Crvena Paprat",
+      "slug": "crvena-paprat-me18l015"
+    },
+    "code": {
+      "id": "ME18L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.469",
+      "lon": "19.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L016",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bistrice",
+      "en": "Bistrice",
+      "slug": "bistrice-me18l016"
+    },
+    "code": {
+      "id": "ME18L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.307",
+      "lon": "19.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mijokusovići",
+      "en": "Mijokusovići",
+      "slug": "mijokusovici-me12l015"
+    },
+    "code": {
+      "id": "ME12L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.63",
+      "lon": "19.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L016",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Viš",
+      "en": "Viš",
+      "slug": "vis-me12l016"
+    },
+    "code": {
+      "id": "ME12L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.613",
+      "lon": "19.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L017",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donje Selo",
+      "en": "Donje Selo",
+      "slug": "donje-selo-me12l017"
+    },
+    "code": {
+      "id": "ME12L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.544",
+      "lon": "19.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gorica",
+      "en": "Gorica",
+      "slug": "gorica-me03l005"
+    },
+    "code": {
+      "id": "ME03L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.293",
+      "lon": "18.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pašina Voda",
+      "en": "Pašina Voda",
+      "slug": "pasina-voda-me21l011"
+    },
+    "code": {
+      "id": "ME21L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.102",
+      "lon": "19.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Moraice",
+      "en": "Moraice",
+      "slug": "moraice-me17l014"
+    },
+    "code": {
+      "id": "ME17L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.272",
+      "lon": "19.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lipci",
+      "en": "Lipci",
+      "slug": "lipci-me08l003"
+    },
+    "code": {
+      "id": "ME08L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.497",
+      "lon": "18.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bijela",
+      "en": "Bijela",
+      "slug": "bijela-me08l004"
+    },
+    "code": {
+      "id": "ME08L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.453",
+      "lon": "18.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Brežine",
+      "en": "Brežine",
+      "slug": "brezine-me04l007"
+    },
+    "code": {
+      "id": "ME04L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.393",
+      "lon": "19.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Trsa",
+      "en": "Trsa",
+      "slug": "trsa-me16l004"
+    },
+    "code": {
+      "id": "ME16L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.191",
+      "lon": "18.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mokro",
+      "en": "Mokro",
+      "slug": "mokro-me20l009"
+    },
+    "code": {
+      "id": "ME20L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.933",
+      "lon": "19.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L017",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Goljemadi",
+      "en": "Goljemadi",
+      "slug": "goljemadi-me18l017"
+    },
+    "code": {
+      "id": "ME18L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.387",
+      "lon": "19.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Godijelji",
+      "en": "Godijelji",
+      "slug": "godijelji-me20l010"
+    },
+    "code": {
+      "id": "ME20L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.996",
+      "lon": "19.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Petrovac na Moru",
+      "en": "Petrovac na Moru",
+      "slug": "petrovac-na-moru-me03l006"
+    },
+    "code": {
+      "id": "ME03L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.206",
+      "lon": "18.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L018",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ponari",
+      "en": "Ponari",
+      "slug": "ponari-me18l018"
+    },
+    "code": {
+      "id": "ME18L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.317",
+      "lon": "19.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L019",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Tuzi",
+      "en": "Tuzi",
+      "slug": "tuzi-me18l019"
+    },
+    "code": {
+      "id": "ME18L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.366",
+      "lon": "19.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L020",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mojanovići",
+      "en": "Mojanovići",
+      "slug": "mojanovici-me18l020"
+    },
+    "code": {
+      "id": "ME18L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.342",
+      "lon": "19.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å ušanj",
+      "en": "Å ušanj",
+      "slug": "a-usanj-me01l008"
+    },
+    "code": {
+      "id": "ME01L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.116",
+      "lon": "19.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L021",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mataguži",
+      "en": "Mataguži",
+      "slug": "mataguzi-me18l021"
+    },
+    "code": {
+      "id": "ME18L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.324",
+      "lon": "19.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dobrota",
+      "en": "Dobrota",
+      "slug": "dobrota-me08l005"
+    },
+    "code": {
+      "id": "ME08L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.454",
+      "lon": "18.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Glibaći",
+      "en": "Glibaći",
+      "slug": "glibaci-me17l015"
+    },
+    "code": {
+      "id": "ME17L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.22",
+      "lon": "19.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L022",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Balođi",
+      "en": "Balođi",
+      "slug": "balo-i-me18l022"
+    },
+    "code": {
+      "id": "ME18L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.46",
+      "lon": "19.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pitomine",
+      "en": "Pitomine",
+      "slug": "pitomine-me21l012"
+    },
+    "code": {
+      "id": "ME21L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.161",
+      "lon": "19.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L023",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Liješnje",
+      "en": "Liješnje",
+      "slug": "lijesnje-me18l023"
+    },
+    "code": {
+      "id": "ME18L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.404",
+      "lon": "19.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L018",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Jastreb",
+      "en": "Jastreb",
+      "slug": "jastreb-me12l018"
+    },
+    "code": {
+      "id": "ME12L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.535",
+      "lon": "19.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L024",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lekići",
+      "en": "Lekići",
+      "slug": "lekici-me18l024"
+    },
+    "code": {
+      "id": "ME18L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.389",
+      "lon": "19.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L019",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lazarev Krst",
+      "en": "Lazarev Krst",
+      "slug": "lazarev-krst-me12l019"
+    },
+    "code": {
+      "id": "ME12L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.504",
+      "lon": "19.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L025",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Grbavci",
+      "en": "Grbavci",
+      "slug": "grbavci-me18l025"
+    },
+    "code": {
+      "id": "ME18L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.367",
+      "lon": "19.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L020",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Martinići",
+      "en": "Donji Martinići",
+      "slug": "donji-martinici-me12l020"
+    },
+    "code": {
+      "id": "ME12L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.539",
+      "lon": "19.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L016",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Nange",
+      "en": "Nange",
+      "slug": "nange-me17l016"
+    },
+    "code": {
+      "id": "ME17L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.421",
+      "lon": "19.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dobra Sela",
+      "en": "Dobra Sela",
+      "slug": "dobra-sela-me20l011"
+    },
+    "code": {
+      "id": "ME20L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.965",
+      "lon": "19.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L026",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Farmaci",
+      "en": "Farmaci",
+      "slug": "farmaci-me18l026"
+    },
+    "code": {
+      "id": "ME18L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.414",
+      "lon": "19.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L021",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vuđica",
+      "en": "Vuđica",
+      "slug": "vu-ica-me12l021"
+    },
+    "code": {
+      "id": "ME12L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.575",
+      "lon": "19.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L017",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vrulja",
+      "en": "Vrulja",
+      "slug": "vrulja-me17l017"
+    },
+    "code": {
+      "id": "ME17L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.217",
+      "lon": "19.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L022",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sekulići",
+      "en": "Sekulići",
+      "slug": "sekulici-me12l022"
+    },
+    "code": {
+      "id": "ME12L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.562",
+      "lon": "19.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20l012"
+    },
+    "code": {
+      "id": "ME20L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.956",
+      "lon": "19.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pišđe",
+      "en": "Pišđe",
+      "slug": "pis-e-me16l005"
+    },
+    "code": {
+      "id": "ME16L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.157",
+      "lon": "18.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L027",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pikalja",
+      "en": "Pikalja",
+      "slug": "pikalja-me18l027"
+    },
+    "code": {
+      "id": "ME18L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.405",
+      "lon": "19.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME13L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Petrova Ravan",
+      "en": "Petrova Ravan",
+      "slug": "petrova-ravan-me13l003"
+    },
+    "code": {
+      "id": "ME13L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.729",
+      "lon": "19.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bjeloši",
+      "en": "Bjeloši",
+      "slug": "bjelosi-me04l008"
+    },
+    "code": {
+      "id": "ME04L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.373",
+      "lon": "18.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L023",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Spuž",
+      "en": "Spuž",
+      "slug": "spuz-me12l023"
+    },
+    "code": {
+      "id": "ME12L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.508",
+      "lon": "19.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donja Bijela",
+      "en": "Donja Bijela",
+      "slug": "donja-bijela-me20l013"
+    },
+    "code": {
+      "id": "ME20L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.914",
+      "lon": "19.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L028",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dodoši",
+      "en": "Dodoši",
+      "slug": "dodosi-me18l028"
+    },
+    "code": {
+      "id": "ME18L028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.329",
+      "lon": "19.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gluhi Do",
+      "en": "Gluhi Do",
+      "slug": "gluhi-do-me04l009"
+    },
+    "code": {
+      "id": "ME04L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.307",
+      "lon": "18.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L018",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vaškovo",
+      "en": "Vaškovo",
+      "slug": "vaskovo-me17l018"
+    },
+    "code": {
+      "id": "ME17L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.094",
+      "lon": "19.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Å titari",
+      "en": "Å titari",
+      "slug": "a-titari-me04l010"
+    },
+    "code": {
+      "id": "ME04L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.441",
+      "lon": "19.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L029",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Stijena",
+      "en": "Stijena",
+      "slug": "stijena-me18l029"
+    },
+    "code": {
+      "id": "ME18L029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.519",
+      "lon": "19.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Staro Selo",
+      "en": "Staro Selo",
+      "slug": "staro-selo-me15l008"
+    },
+    "code": {
+      "id": "ME15L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.718",
+      "lon": "19.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Provalija",
+      "en": "Provalija",
+      "slug": "provalija-me20l014"
+    },
+    "code": {
+      "id": "ME20L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.064",
+      "lon": "19.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L030",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Progonovići",
+      "en": "Progonovići",
+      "slug": "progonovici-me18l030"
+    },
+    "code": {
+      "id": "ME18L030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.431",
+      "lon": "19.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME06L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Prnjavor",
+      "en": "Prnjavor",
+      "slug": "prnjavor-me06l001"
+    },
+    "code": {
+      "id": "ME06L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME06",
+      "level": 1,
+      "name": {
+        "local": "Plav",
+        "en": "Plav",
+        "slug": "plav-me06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME06",
+        "level": 1,
+        "name": {
+          "local": "Plav",
+          "en": "Plav",
+          "slug": "plav-me06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.598",
+      "lon": "19.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L019",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Premćani",
+      "en": "Premćani",
+      "slug": "premcani-me17l019"
+    },
+    "code": {
+      "id": "ME17L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.12",
+      "lon": "19.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ođinići",
+      "en": "Ođinići",
+      "slug": "o-inici-me04l011"
+    },
+    "code": {
+      "id": "ME04L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.354",
+      "lon": "18.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Oblatno",
+      "en": "Oblatno",
+      "slug": "oblatno-me15l009"
+    },
+    "code": {
+      "id": "ME15L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.759",
+      "lon": "19.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Meterizi",
+      "en": "Meterizi",
+      "slug": "meterizi-me04l012"
+    },
+    "code": {
+      "id": "ME04L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.378",
+      "lon": "19.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME13L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MeÄ‘urijeđje",
+      "en": "MeÄ‘urijeđje",
+      "slug": "mea-urije-je-me13l004"
+    },
+    "code": {
+      "id": "ME13L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.724",
+      "lon": "19.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME20L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Malinsko",
+      "en": "Malinsko",
+      "slug": "malinsko-me20l015"
+    },
+    "code": {
+      "id": "ME20L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME20",
+        "level": 1,
+        "name": {
+          "local": "Å avnik",
+          "en": "Å avnik",
+          "slug": "a-avnik-me20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.941",
+      "lon": "19.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L024",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Malenza",
+      "en": "Malenza",
+      "slug": "malenza-me12l024"
+    },
+    "code": {
+      "id": "ME12L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.496",
+      "lon": "19.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L020",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lever Tara",
+      "en": "Lever Tara",
+      "slug": "lever-tara-me17l020"
+    },
+    "code": {
+      "id": "ME17L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.181",
+      "lon": "19.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Drušići",
+      "en": "Drušići",
+      "slug": "drusici-me04l013"
+    },
+    "code": {
+      "id": "ME04L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.356",
+      "lon": "19.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Stoliv",
+      "en": "Donji Stoliv",
+      "slug": "donji-stoliv-me08l006"
+    },
+    "code": {
+      "id": "ME08L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.47",
+      "lon": "18.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L025",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Rsojevići",
+      "en": "Donji Rsojevići",
+      "slug": "donji-rsojevici-me12l025"
+    },
+    "code": {
+      "id": "ME12L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.6",
+      "lon": "19.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME02L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ulcinj",
+      "en": "Ulcinj",
+      "slug": "ulcinj-me02l001"
+    },
+    "code": {
+      "id": "ME02L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME02",
+      "level": 1,
+      "name": {
+        "local": "Ulcinj",
+        "en": "Ulcinj",
+        "slug": "ulcinj-me02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME02",
+        "level": 1,
+        "name": {
+          "local": "Ulcinj",
+          "en": "Ulcinj",
+          "slug": "ulcinj-me02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.929",
+      "lon": "19.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME21L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Motiđki Gaj",
+      "en": "Motiđki Gaj",
+      "slug": "moti-ki-gaj-me21l013"
+    },
+    "code": {
+      "id": "ME21L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME21",
+        "level": 1,
+        "name": {
+          "local": "Žabljak",
+          "en": "Žabljak",
+          "slug": "zabljak-me21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.13",
+      "lon": "19.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME07L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ã�enovići",
+      "en": "Ã�enovići",
+      "slug": "a-enovici-me07l003"
+    },
+    "code": {
+      "id": "ME07L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME07",
+      "level": 1,
+      "name": {
+        "local": "Herceg Novi",
+        "en": "Herceg Novi",
+        "slug": "herceg-novi-me07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME07",
+        "level": 1,
+        "name": {
+          "local": "Herceg Novi",
+          "en": "Herceg Novi",
+          "slug": "herceg-novi-me07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.437",
+      "lon": "18.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME15L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bršno",
+      "en": "Bršno",
+      "slug": "brsno-me15l010"
+    },
+    "code": {
+      "id": "ME15L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME15",
+        "level": 1,
+        "name": {
+          "local": "Nikšic",
+          "en": "Nikšic",
+          "slug": "niksic-me15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.727",
+      "lon": "19.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L026",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kosić",
+      "en": "Kosić",
+      "slug": "kosic-me12l026"
+    },
+    "code": {
+      "id": "ME12L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.534",
+      "lon": "19.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L027",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bobulja",
+      "en": "Bobulja",
+      "slug": "bobulja-me12l027"
+    },
+    "code": {
+      "id": "ME12L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.554",
+      "lon": "19.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME17L021",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17l021"
+    },
+    "code": {
+      "id": "ME17L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME17",
+        "level": 1,
+        "name": {
+          "local": "Pljevlja",
+          "en": "Pljevlja",
+          "slug": "pljevlja-me17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.357",
+      "lon": "19.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Muo",
+      "en": "Muo",
+      "slug": "muo-me08l007"
+    },
+    "code": {
+      "id": "ME08L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.432",
+      "lon": "18.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME04L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Skaljari",
+      "en": "Skaljari",
+      "slug": "skaljari-me04l014"
+    },
+    "code": {
+      "id": "ME04L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME04",
+        "level": 1,
+        "name": {
+          "local": "Cetinje",
+          "en": "Cetinje",
+          "slug": "cetinje-me04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.419",
+      "lon": "18.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME01L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dobra Voda",
+      "en": "Dobra Voda",
+      "slug": "dobra-voda-me01l009"
+    },
+    "code": {
+      "id": "ME01L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME01",
+        "level": 1,
+        "name": {
+          "local": "Bar",
+          "en": "Bar",
+          "slug": "bar-me01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.049",
+      "lon": "19.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L031",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dinosa",
+      "en": "Dinosa",
+      "slug": "dinosa-me18l031"
+    },
+    "code": {
+      "id": "ME18L031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.419",
+      "lon": "19.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME09L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Andrijevica",
+      "en": "Andrijevica",
+      "slug": "andrijevica-me09l001"
+    },
+    "code": {
+      "id": "ME09L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME09",
+      "level": 1,
+      "name": {
+        "local": "Andrijevica",
+        "en": "Andrijevica",
+        "slug": "andrijevica-me09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME09",
+        "level": 1,
+        "name": {
+          "local": "Andrijevica",
+          "en": "Andrijevica",
+          "slug": "andrijevica-me09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.734",
+      "lon": "19.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L032",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Goricani",
+      "en": "Goricani",
+      "slug": "goricani-me18l032"
+    },
+    "code": {
+      "id": "ME18L032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.332",
+      "lon": "19.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME19L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kamenari",
+      "en": "Kamenari",
+      "slug": "kamenari-me19l007"
+    },
+    "code": {
+      "id": "ME19L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME19",
+        "level": 1,
+        "name": {
+          "local": "Tivat",
+          "en": "Tivat",
+          "slug": "tivat-me19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.467",
+      "lon": "18.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME08L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Prcanj",
+      "en": "Prcanj",
+      "slug": "prcanj-me08l008"
+    },
+    "code": {
+      "id": "ME08L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME08",
+        "level": 1,
+        "name": {
+          "local": "Kotor",
+          "en": "Kotor",
+          "slug": "kotor-me08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.458",
+      "lon": "18.742"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

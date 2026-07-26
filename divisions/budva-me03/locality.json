@@ -1,0 +1,272 @@
+[
+  {
+    "id": "ME03L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ã�enaši",
+      "en": "Ã�enaši",
+      "slug": "a-enasi-me03l004"
+    },
+    "code": {
+      "id": "ME03L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.256",
+      "lon": "18.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Beđići",
+      "en": "Beđići",
+      "slug": "be-ici-me03l003"
+    },
+    "code": {
+      "id": "ME03L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.284",
+      "lon": "18.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Budva",
+      "en": "Budva",
+      "slug": "budva-me03l001"
+    },
+    "code": {
+      "id": "ME03L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.286",
+      "lon": "18.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gorica",
+      "en": "Gorica",
+      "slug": "gorica-me03l005"
+    },
+    "code": {
+      "id": "ME03L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.293",
+      "lon": "18.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Petrovac na Moru",
+      "en": "Petrovac na Moru",
+      "slug": "petrovac-na-moru-me03l006"
+    },
+    "code": {
+      "id": "ME03L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.206",
+      "lon": "18.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME03L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sveti Stefan",
+      "en": "Sveti Stefan",
+      "slug": "sveti-stefan-me03l002"
+    },
+    "code": {
+      "id": "ME03L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME03",
+      "level": 1,
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME03",
+        "level": 1,
+        "name": {
+          "local": "Budva",
+          "en": "Budva",
+          "slug": "budva-me03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.256",
+      "lon": "18.891"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

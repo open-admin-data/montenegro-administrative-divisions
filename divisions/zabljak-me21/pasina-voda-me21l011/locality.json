@@ -1,0 +1,45 @@
+{
+  "id": "ME21L011",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Pašina Voda",
+    "en": "Pašina Voda",
+    "slug": "pasina-voda-me21l011"
+  },
+  "code": {
+    "id": "ME21L011",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME21",
+    "level": 1,
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.102",
+    "lon": "19.118"
+  },
+  "metadata": {},
+  "source": {}
+}

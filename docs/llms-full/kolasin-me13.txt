@@ -1,0 +1,29 @@
+# Kolašin — Montenegro Administrative Divisions
+
+> 4 localitys
+> Code: ME13
+> Coordinates: 42.794, 19.405
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### KolaÂµin
+
+Code: ME13L001, Coordinates: 42.822, 19.517
+
+
+### MeÄ‘urijeđje
+
+Code: ME13L004, Coordinates: 42.724, 19.367
+
+
+### Petrova Ravan
+
+Code: ME13L003, Coordinates: 42.729, 19.416
+
+
+### Selišta
+
+Code: ME13L002, Coordinates: 42.735, 19.491
+
+

@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "ME18L022",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Balođi",
+      "en": "Balođi",
+      "slug": "balo-i-me18l022"
+    },
+    "code": {
+      "id": "ME18L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.46",
+      "lon": "19.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Beri",
+      "en": "Beri",
+      "slug": "beri-me18l008"
+    },
+    "code": {
+      "id": "ME18L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.433",
+      "lon": "19.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bigor",
+      "en": "Bigor",
+      "slug": "bigor-me18l007"
+    },
+    "code": {
+      "id": "ME18L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.399",
+      "lon": "19.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bijelo Polje",
+      "en": "Bijelo Polje",
+      "slug": "bijelo-polje-me18l006"
+    },
+    "code": {
+      "id": "ME18L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.303",
+      "lon": "19.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Biođe",
+      "en": "Biođe",
+      "slug": "bio-e-me18l001"
+    },
+    "code": {
+      "id": "ME18L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.513",
+      "lon": "19.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L016",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bistrice",
+      "en": "Bistrice",
+      "slug": "bistrice-me18l016"
+    },
+    "code": {
+      "id": "ME18L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.307",
+      "lon": "19.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bobija",
+      "en": "Bobija",
+      "slug": "bobija-me18l013"
+    },
+    "code": {
+      "id": "ME18L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.348",
+      "lon": "19.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Botun",
+      "en": "Botun",
+      "slug": "botun-me18l014"
+    },
+    "code": {
+      "id": "ME18L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.385",
+      "lon": "19.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Buronji",
+      "en": "Buronji",
+      "slug": "buronji-me18l005"
+    },
+    "code": {
+      "id": "ME18L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.431",
+      "lon": "19.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Crvena Paprat",
+      "en": "Crvena Paprat",
+      "slug": "crvena-paprat-me18l015"
+    },
+    "code": {
+      "id": "ME18L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.469",
+      "lon": "19.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Daljam",
+      "en": "Daljam",
+      "slug": "daljam-me18l003"
+    },
+    "code": {
+      "id": "ME18L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.487",
+      "lon": "19.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L031",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dinosa",
+      "en": "Dinosa",
+      "slug": "dinosa-me18l031"
+    },
+    "code": {
+      "id": "ME18L031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.419",
+      "lon": "19.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L028",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dodoši",
+      "en": "Dodoši",
+      "slug": "dodosi-me18l028"
+    },
+    "code": {
+      "id": "ME18L028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.329",
+      "lon": "19.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Kokoti",
+      "en": "Donji Kokoti",
+      "slug": "donji-kokoti-me18l002"
+    },
+    "code": {
+      "id": "ME18L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.401",
+      "lon": "19.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L026",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Farmaci",
+      "en": "Farmaci",
+      "slug": "farmaci-me18l026"
+    },
+    "code": {
+      "id": "ME18L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.414",
+      "lon": "19.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L017",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Goljemadi",
+      "en": "Goljemadi",
+      "slug": "goljemadi-me18l017"
+    },
+    "code": {
+      "id": "ME18L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.387",
+      "lon": "19.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L032",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Goricani",
+      "en": "Goricani",
+      "slug": "goricani-me18l032"
+    },
+    "code": {
+      "id": "ME18L032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.332",
+      "lon": "19.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gornji Kokoti",
+      "en": "Gornji Kokoti",
+      "slug": "gornji-kokoti-me18l010"
+    },
+    "code": {
+      "id": "ME18L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.398",
+      "lon": "19.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L025",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Grbavci",
+      "en": "Grbavci",
+      "slug": "grbavci-me18l025"
+    },
+    "code": {
+      "id": "ME18L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.367",
+      "lon": "19.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kurilo",
+      "en": "Kurilo",
+      "slug": "kurilo-me18l009"
+    },
+    "code": {
+      "id": "ME18L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.298",
+      "lon": "19.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L024",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lekići",
+      "en": "Lekići",
+      "slug": "lekici-me18l024"
+    },
+    "code": {
+      "id": "ME18L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.389",
+      "lon": "19.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L023",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Liješnje",
+      "en": "Liješnje",
+      "slug": "lijesnje-me18l023"
+    },
+    "code": {
+      "id": "ME18L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.404",
+      "lon": "19.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L021",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mataguži",
+      "en": "Mataguži",
+      "slug": "mataguzi-me18l021"
+    },
+    "code": {
+      "id": "ME18L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.324",
+      "lon": "19.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L020",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mojanovići",
+      "en": "Mojanovići",
+      "slug": "mojanovici-me18l020"
+    },
+    "code": {
+      "id": "ME18L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.342",
+      "lon": "19.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L027",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pikalja",
+      "en": "Pikalja",
+      "slug": "pikalja-me18l027"
+    },
+    "code": {
+      "id": "ME18L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.405",
+      "lon": "19.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L018",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ponari",
+      "en": "Ponari",
+      "slug": "ponari-me18l018"
+    },
+    "code": {
+      "id": "ME18L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.317",
+      "lon": "19.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L030",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Progonovići",
+      "en": "Progonovići",
+      "slug": "progonovici-me18l030"
+    },
+    "code": {
+      "id": "ME18L030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.431",
+      "lon": "19.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L029",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Stijena",
+      "en": "Stijena",
+      "slug": "stijena-me18l029"
+    },
+    "code": {
+      "id": "ME18L029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.519",
+      "lon": "19.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L019",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Tuzi",
+      "en": "Tuzi",
+      "slug": "tuzi-me18l019"
+    },
+    "code": {
+      "id": "ME18L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.366",
+      "lon": "19.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ubli",
+      "en": "Ubli",
+      "slug": "ubli-me18l004"
+    },
+    "code": {
+      "id": "ME18L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.584",
+      "lon": "19.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vranj",
+      "en": "Vranj",
+      "slug": "vranj-me18l012"
+    },
+    "code": {
+      "id": "ME18L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.326",
+      "lon": "19.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME18L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vranjina",
+      "en": "Vranjina",
+      "slug": "vranjina-me18l011"
+    },
+    "code": {
+      "id": "ME18L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME18",
+        "level": 1,
+        "name": {
+          "local": "Podgorica",
+          "en": "Podgorica",
+          "slug": "podgorica-me18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.278",
+      "lon": "19.134"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

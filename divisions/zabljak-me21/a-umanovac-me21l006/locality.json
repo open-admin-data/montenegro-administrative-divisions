@@ -1,0 +1,45 @@
+{
+  "id": "ME21L006",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Å umanovac",
+    "en": "Å umanovac",
+    "slug": "a-umanovac-me21l006"
+  },
+  "code": {
+    "id": "ME21L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME21",
+    "level": 1,
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.155",
+    "lon": "19.188"
+  },
+  "metadata": {},
+  "source": {}
+}

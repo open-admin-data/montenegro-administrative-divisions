@@ -1,0 +1,45 @@
+{
+  "id": "ME12L025",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Donji Rsojevići",
+    "en": "Donji Rsojevići",
+    "slug": "donji-rsojevici-me12l025"
+  },
+  "code": {
+    "id": "ME12L025",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME12",
+    "level": 1,
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.6",
+    "lon": "19.095"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME17L008",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Potkovađ",
+    "en": "Potkovađ",
+    "slug": "potkova-me17l008"
+  },
+  "code": {
+    "id": "ME17L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.464",
+    "lon": "19.108"
+  },
+  "metadata": {},
+  "source": {}
+}

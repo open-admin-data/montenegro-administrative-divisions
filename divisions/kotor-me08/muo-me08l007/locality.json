@@ -1,0 +1,45 @@
+{
+  "id": "ME08L007",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Muo",
+    "en": "Muo",
+    "slug": "muo-me08l007"
+  },
+  "code": {
+    "id": "ME08L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME08",
+    "level": 1,
+    "name": {
+      "local": "Kotor",
+      "en": "Kotor",
+      "slug": "kotor-me08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.432",
+    "lon": "18.758"
+  },
+  "metadata": {},
+  "source": {}
+}

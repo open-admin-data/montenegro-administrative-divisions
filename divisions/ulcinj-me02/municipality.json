@@ -1,0 +1,33 @@
+{
+  "id": "ME02",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ulcinj",
+    "en": "Ulcinj",
+    "slug": "ulcinj-me02"
+  },
+  "code": {
+    "id": "ME02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "41.969",
+    "lon": "19.287"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/ulcinj-me02/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME09L001",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Andrijevica",
+    "en": "Andrijevica",
+    "slug": "andrijevica-me09l001"
+  },
+  "code": {
+    "id": "ME09L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME09",
+    "level": 1,
+    "name": {
+      "local": "Andrijevica",
+      "en": "Andrijevica",
+      "slug": "andrijevica-me09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME09",
+      "level": 1,
+      "name": {
+        "local": "Andrijevica",
+        "en": "Andrijevica",
+        "slug": "andrijevica-me09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.734",
+    "lon": "19.792"
+  },
+  "metadata": {},
+  "source": {}
+}

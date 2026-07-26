@@ -1,0 +1,33 @@
+{
+  "id": "ME09",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Andrijevica",
+    "en": "Andrijevica",
+    "slug": "andrijevica-me09"
+  },
+  "code": {
+    "id": "ME09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.706",
+    "lon": "19.77"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/andrijevica-me09/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,2445 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/me/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/montenegro-administrative-divisions",
+  "data": [
+    {
+      "id": "ME01",
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      },
+      "code": {
+        "id": "ME01",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME01L001",
+          "name": {
+            "local": "Stari Bar",
+            "en": "Stari Bar",
+            "slug": "stari-bar-me01l001"
+          },
+          "code": {
+            "id": "ME01L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L002",
+          "name": {
+            "local": "Bar",
+            "en": "Bar",
+            "slug": "bar-me01l002"
+          },
+          "code": {
+            "id": "ME01L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L003",
+          "name": {
+            "local": "Otođići",
+            "en": "Otođići",
+            "slug": "oto-ici-me01l003"
+          },
+          "code": {
+            "id": "ME01L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L004",
+          "name": {
+            "local": "Dupilo",
+            "en": "Dupilo",
+            "slug": "dupilo-me01l004"
+          },
+          "code": {
+            "id": "ME01L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L005",
+          "name": {
+            "local": "Virpazar",
+            "en": "Virpazar",
+            "slug": "virpazar-me01l005"
+          },
+          "code": {
+            "id": "ME01L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L006",
+          "name": {
+            "local": "Sutomore",
+            "en": "Sutomore",
+            "slug": "sutomore-me01l006"
+          },
+          "code": {
+            "id": "ME01L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L007",
+          "name": {
+            "local": "Sotonići",
+            "en": "Sotonići",
+            "slug": "sotonici-me01l007"
+          },
+          "code": {
+            "id": "ME01L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L008",
+          "name": {
+            "local": "Å ušanj",
+            "en": "Å ušanj",
+            "slug": "a-usanj-me01l008"
+          },
+          "code": {
+            "id": "ME01L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME01L009",
+          "name": {
+            "local": "Dobra Voda",
+            "en": "Dobra Voda",
+            "slug": "dobra-voda-me01l009"
+          },
+          "code": {
+            "id": "ME01L009",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME02",
+      "name": {
+        "local": "Ulcinj",
+        "en": "Ulcinj",
+        "slug": "ulcinj-me02"
+      },
+      "code": {
+        "id": "ME02",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME02L001",
+          "name": {
+            "local": "Ulcinj",
+            "en": "Ulcinj",
+            "slug": "ulcinj-me02l001"
+          },
+          "code": {
+            "id": "ME02L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME03",
+      "name": {
+        "local": "Budva",
+        "en": "Budva",
+        "slug": "budva-me03"
+      },
+      "code": {
+        "id": "ME03",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME03L001",
+          "name": {
+            "local": "Budva",
+            "en": "Budva",
+            "slug": "budva-me03l001"
+          },
+          "code": {
+            "id": "ME03L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME03L002",
+          "name": {
+            "local": "Sveti Stefan",
+            "en": "Sveti Stefan",
+            "slug": "sveti-stefan-me03l002"
+          },
+          "code": {
+            "id": "ME03L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME03L003",
+          "name": {
+            "local": "Beđići",
+            "en": "Beđići",
+            "slug": "be-ici-me03l003"
+          },
+          "code": {
+            "id": "ME03L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME03L004",
+          "name": {
+            "local": "Ã�enaši",
+            "en": "Ã�enaši",
+            "slug": "a-enasi-me03l004"
+          },
+          "code": {
+            "id": "ME03L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME03L005",
+          "name": {
+            "local": "Gorica",
+            "en": "Gorica",
+            "slug": "gorica-me03l005"
+          },
+          "code": {
+            "id": "ME03L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME03L006",
+          "name": {
+            "local": "Petrovac na Moru",
+            "en": "Petrovac na Moru",
+            "slug": "petrovac-na-moru-me03l006"
+          },
+          "code": {
+            "id": "ME03L006",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME04",
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      },
+      "code": {
+        "id": "ME04",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME04L001",
+          "name": {
+            "local": "Rijeka Crnojevića",
+            "en": "Rijeka Crnojevića",
+            "slug": "rijeka-crnojevica-me04l001"
+          },
+          "code": {
+            "id": "ME04L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L002",
+          "name": {
+            "local": "Kotor",
+            "en": "Kotor",
+            "slug": "kotor-me04l002"
+          },
+          "code": {
+            "id": "ME04L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L003",
+          "name": {
+            "local": "Dobrsko Selo",
+            "en": "Dobrsko Selo",
+            "slug": "dobrsko-selo-me04l003"
+          },
+          "code": {
+            "id": "ME04L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L004",
+          "name": {
+            "local": "Njeguši",
+            "en": "Njeguši",
+            "slug": "njegusi-me04l004"
+          },
+          "code": {
+            "id": "ME04L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L005",
+          "name": {
+            "local": "Rvaši",
+            "en": "Rvaši",
+            "slug": "rvasi-me04l005"
+          },
+          "code": {
+            "id": "ME04L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L006",
+          "name": {
+            "local": "Ceklin",
+            "en": "Ceklin",
+            "slug": "ceklin-me04l006"
+          },
+          "code": {
+            "id": "ME04L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L007",
+          "name": {
+            "local": "Brežine",
+            "en": "Brežine",
+            "slug": "brezine-me04l007"
+          },
+          "code": {
+            "id": "ME04L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L008",
+          "name": {
+            "local": "Bjeloši",
+            "en": "Bjeloši",
+            "slug": "bjelosi-me04l008"
+          },
+          "code": {
+            "id": "ME04L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L009",
+          "name": {
+            "local": "Gluhi Do",
+            "en": "Gluhi Do",
+            "slug": "gluhi-do-me04l009"
+          },
+          "code": {
+            "id": "ME04L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L010",
+          "name": {
+            "local": "Å titari",
+            "en": "Å titari",
+            "slug": "a-titari-me04l010"
+          },
+          "code": {
+            "id": "ME04L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L011",
+          "name": {
+            "local": "Ođinići",
+            "en": "Ođinići",
+            "slug": "o-inici-me04l011"
+          },
+          "code": {
+            "id": "ME04L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L012",
+          "name": {
+            "local": "Meterizi",
+            "en": "Meterizi",
+            "slug": "meterizi-me04l012"
+          },
+          "code": {
+            "id": "ME04L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L013",
+          "name": {
+            "local": "Drušići",
+            "en": "Drušići",
+            "slug": "drusici-me04l013"
+          },
+          "code": {
+            "id": "ME04L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME04L014",
+          "name": {
+            "local": "Skaljari",
+            "en": "Skaljari",
+            "slug": "skaljari-me04l014"
+          },
+          "code": {
+            "id": "ME04L014",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME05",
+      "name": {
+        "local": "Rožaje",
+        "en": "Rožaje",
+        "slug": "rozaje-me05"
+      },
+      "code": {
+        "id": "ME05",
+        "iso": null
+      },
+      "locality": []
+    },
+    {
+      "id": "ME06",
+      "name": {
+        "local": "Plav",
+        "en": "Plav",
+        "slug": "plav-me06"
+      },
+      "code": {
+        "id": "ME06",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME06L001",
+          "name": {
+            "local": "Prnjavor",
+            "en": "Prnjavor",
+            "slug": "prnjavor-me06l001"
+          },
+          "code": {
+            "id": "ME06L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME07",
+      "name": {
+        "local": "Herceg Novi",
+        "en": "Herceg Novi",
+        "slug": "herceg-novi-me07"
+      },
+      "code": {
+        "id": "ME07",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME07L001",
+          "name": {
+            "local": "Herceg-Novi",
+            "en": "Herceg-Novi",
+            "slug": "herceg-novi-me07l001"
+          },
+          "code": {
+            "id": "ME07L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME07L002",
+          "name": {
+            "local": "Igalo",
+            "en": "Igalo",
+            "slug": "igalo-me07l002"
+          },
+          "code": {
+            "id": "ME07L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME07L003",
+          "name": {
+            "local": "Ã�enovići",
+            "en": "Ã�enovići",
+            "slug": "a-enovici-me07l003"
+          },
+          "code": {
+            "id": "ME07L003",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME08",
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      },
+      "code": {
+        "id": "ME08",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME08L001",
+          "name": {
+            "local": "Risan",
+            "en": "Risan",
+            "slug": "risan-me08l001"
+          },
+          "code": {
+            "id": "ME08L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME08L002",
+          "name": {
+            "local": "Perast",
+            "en": "Perast",
+            "slug": "perast-me08l002"
+          },
+          "code": {
+            "id": "ME08L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME08L003",
+          "name": {
+            "local": "Lipci",
+            "en": "Lipci",
+            "slug": "lipci-me08l003"
+          },
+          "code": {
+            "id": "ME08L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME08L004",
+          "name": {
+            "local": "Bijela",
+            "en": "Bijela",
+            "slug": "bijela-me08l004"
+          },
+          "code": {
+            "id": "ME08L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME08L005",
+          "name": {
+            "local": "Dobrota",
+            "en": "Dobrota",
+            "slug": "dobrota-me08l005"
+          },
+          "code": {
+            "id": "ME08L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME08L006",
+          "name": {
+            "local": "Donji Stoliv",
+            "en": "Donji Stoliv",
+            "slug": "donji-stoliv-me08l006"
+          },
+          "code": {
+            "id": "ME08L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME08L007",
+          "name": {
+            "local": "Muo",
+            "en": "Muo",
+            "slug": "muo-me08l007"
+          },
+          "code": {
+            "id": "ME08L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME08L008",
+          "name": {
+            "local": "Prcanj",
+            "en": "Prcanj",
+            "slug": "prcanj-me08l008"
+          },
+          "code": {
+            "id": "ME08L008",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME09",
+      "name": {
+        "local": "Andrijevica",
+        "en": "Andrijevica",
+        "slug": "andrijevica-me09"
+      },
+      "code": {
+        "id": "ME09",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME09L001",
+          "name": {
+            "local": "Andrijevica",
+            "en": "Andrijevica",
+            "slug": "andrijevica-me09l001"
+          },
+          "code": {
+            "id": "ME09L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME10",
+      "name": {
+        "local": "Berane",
+        "en": "Berane",
+        "slug": "berane-me10"
+      },
+      "code": {
+        "id": "ME10",
+        "iso": null
+      },
+      "locality": []
+    },
+    {
+      "id": "ME11",
+      "name": {
+        "local": "Bijelo Polje",
+        "en": "Bijelo Polje",
+        "slug": "bijelo-polje-me11"
+      },
+      "code": {
+        "id": "ME11",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME11L001",
+          "name": {
+            "local": "Barice",
+            "en": "Barice",
+            "slug": "barice-me11l001"
+          },
+          "code": {
+            "id": "ME11L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME12",
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      },
+      "code": {
+        "id": "ME12",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME12L001",
+          "name": {
+            "local": "Orja Luka",
+            "en": "Orja Luka",
+            "slug": "orja-luka-me12l001"
+          },
+          "code": {
+            "id": "ME12L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L002",
+          "name": {
+            "local": "Danilovgrad",
+            "en": "Danilovgrad",
+            "slug": "danilovgrad-me12l002"
+          },
+          "code": {
+            "id": "ME12L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L003",
+          "name": {
+            "local": "Rošca",
+            "en": "Rošca",
+            "slug": "rosca-me12l003"
+          },
+          "code": {
+            "id": "ME12L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L004",
+          "name": {
+            "local": "Ćurilac",
+            "en": "Ćurilac",
+            "slug": "curilac-me12l004"
+          },
+          "code": {
+            "id": "ME12L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L005",
+          "name": {
+            "local": "Potkula",
+            "en": "Potkula",
+            "slug": "potkula-me12l005"
+          },
+          "code": {
+            "id": "ME12L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L006",
+          "name": {
+            "local": "Lalevići",
+            "en": "Lalevići",
+            "slug": "lalevici-me12l006"
+          },
+          "code": {
+            "id": "ME12L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L007",
+          "name": {
+            "local": "Podglavica",
+            "en": "Podglavica",
+            "slug": "podglavica-me12l007"
+          },
+          "code": {
+            "id": "ME12L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L008",
+          "name": {
+            "local": "Bogićevići",
+            "en": "Bogićevići",
+            "slug": "bogicevici-me12l008"
+          },
+          "code": {
+            "id": "ME12L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L009",
+          "name": {
+            "local": "Gorica",
+            "en": "Gorica",
+            "slug": "gorica-me12l009"
+          },
+          "code": {
+            "id": "ME12L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L010",
+          "name": {
+            "local": "Frutak",
+            "en": "Frutak",
+            "slug": "frutak-me12l010"
+          },
+          "code": {
+            "id": "ME12L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L011",
+          "name": {
+            "local": "Kujava",
+            "en": "Kujava",
+            "slug": "kujava-me12l011"
+          },
+          "code": {
+            "id": "ME12L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L012",
+          "name": {
+            "local": "Gruda",
+            "en": "Gruda",
+            "slug": "gruda-me12l012"
+          },
+          "code": {
+            "id": "ME12L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L013",
+          "name": {
+            "local": "Grbe",
+            "en": "Grbe",
+            "slug": "grbe-me12l013"
+          },
+          "code": {
+            "id": "ME12L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L014",
+          "name": {
+            "local": "Bare Å umanovića",
+            "en": "Bare Å umanovića",
+            "slug": "bare-a-umanovica-me12l014"
+          },
+          "code": {
+            "id": "ME12L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L015",
+          "name": {
+            "local": "Mijokusovići",
+            "en": "Mijokusovići",
+            "slug": "mijokusovici-me12l015"
+          },
+          "code": {
+            "id": "ME12L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L016",
+          "name": {
+            "local": "Viš",
+            "en": "Viš",
+            "slug": "vis-me12l016"
+          },
+          "code": {
+            "id": "ME12L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L017",
+          "name": {
+            "local": "Donje Selo",
+            "en": "Donje Selo",
+            "slug": "donje-selo-me12l017"
+          },
+          "code": {
+            "id": "ME12L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L018",
+          "name": {
+            "local": "Jastreb",
+            "en": "Jastreb",
+            "slug": "jastreb-me12l018"
+          },
+          "code": {
+            "id": "ME12L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L019",
+          "name": {
+            "local": "Lazarev Krst",
+            "en": "Lazarev Krst",
+            "slug": "lazarev-krst-me12l019"
+          },
+          "code": {
+            "id": "ME12L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L020",
+          "name": {
+            "local": "Donji Martinići",
+            "en": "Donji Martinići",
+            "slug": "donji-martinici-me12l020"
+          },
+          "code": {
+            "id": "ME12L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L021",
+          "name": {
+            "local": "Vuđica",
+            "en": "Vuđica",
+            "slug": "vu-ica-me12l021"
+          },
+          "code": {
+            "id": "ME12L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L022",
+          "name": {
+            "local": "Sekulići",
+            "en": "Sekulići",
+            "slug": "sekulici-me12l022"
+          },
+          "code": {
+            "id": "ME12L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L023",
+          "name": {
+            "local": "Spuž",
+            "en": "Spuž",
+            "slug": "spuz-me12l023"
+          },
+          "code": {
+            "id": "ME12L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L024",
+          "name": {
+            "local": "Malenza",
+            "en": "Malenza",
+            "slug": "malenza-me12l024"
+          },
+          "code": {
+            "id": "ME12L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L025",
+          "name": {
+            "local": "Donji Rsojevići",
+            "en": "Donji Rsojevići",
+            "slug": "donji-rsojevici-me12l025"
+          },
+          "code": {
+            "id": "ME12L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L026",
+          "name": {
+            "local": "Kosić",
+            "en": "Kosić",
+            "slug": "kosic-me12l026"
+          },
+          "code": {
+            "id": "ME12L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME12L027",
+          "name": {
+            "local": "Bobulja",
+            "en": "Bobulja",
+            "slug": "bobulja-me12l027"
+          },
+          "code": {
+            "id": "ME12L027",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME13",
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      },
+      "code": {
+        "id": "ME13",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME13L001",
+          "name": {
+            "local": "KolaÂµin",
+            "en": "KolaÂµin",
+            "slug": "kolaa-in-me13l001"
+          },
+          "code": {
+            "id": "ME13L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME13L002",
+          "name": {
+            "local": "Selišta",
+            "en": "Selišta",
+            "slug": "selista-me13l002"
+          },
+          "code": {
+            "id": "ME13L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME13L003",
+          "name": {
+            "local": "Petrova Ravan",
+            "en": "Petrova Ravan",
+            "slug": "petrova-ravan-me13l003"
+          },
+          "code": {
+            "id": "ME13L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME13L004",
+          "name": {
+            "local": "MeÄ‘urijeđje",
+            "en": "MeÄ‘urijeđje",
+            "slug": "mea-urije-je-me13l004"
+          },
+          "code": {
+            "id": "ME13L004",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME14",
+      "name": {
+        "local": "Mojkovac",
+        "en": "Mojkovac",
+        "slug": "mojkovac-me14"
+      },
+      "code": {
+        "id": "ME14",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME14L001",
+          "name": {
+            "local": "Mojkovac",
+            "en": "Mojkovac",
+            "slug": "mojkovac-me14l001"
+          },
+          "code": {
+            "id": "ME14L001",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME15",
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      },
+      "code": {
+        "id": "ME15",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME15L001",
+          "name": {
+            "local": "Nikšić",
+            "en": "Nikšić",
+            "slug": "niksic-me15l001"
+          },
+          "code": {
+            "id": "ME15L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L002",
+          "name": {
+            "local": "Duđice",
+            "en": "Duđice",
+            "slug": "du-ice-me15l002"
+          },
+          "code": {
+            "id": "ME15L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L003",
+          "name": {
+            "local": "Kuta",
+            "en": "Kuta",
+            "slug": "kuta-me15l003"
+          },
+          "code": {
+            "id": "ME15L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L004",
+          "name": {
+            "local": "Zagrad",
+            "en": "Zagrad",
+            "slug": "zagrad-me15l004"
+          },
+          "code": {
+            "id": "ME15L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L005",
+          "name": {
+            "local": "Morakovo",
+            "en": "Morakovo",
+            "slug": "morakovo-me15l005"
+          },
+          "code": {
+            "id": "ME15L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L006",
+          "name": {
+            "local": "Milođani",
+            "en": "Milođani",
+            "slug": "milo-ani-me15l006"
+          },
+          "code": {
+            "id": "ME15L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L007",
+          "name": {
+            "local": "Liverovići",
+            "en": "Liverovići",
+            "slug": "liverovici-me15l007"
+          },
+          "code": {
+            "id": "ME15L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L008",
+          "name": {
+            "local": "Staro Selo",
+            "en": "Staro Selo",
+            "slug": "staro-selo-me15l008"
+          },
+          "code": {
+            "id": "ME15L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L009",
+          "name": {
+            "local": "Oblatno",
+            "en": "Oblatno",
+            "slug": "oblatno-me15l009"
+          },
+          "code": {
+            "id": "ME15L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME15L010",
+          "name": {
+            "local": "Bršno",
+            "en": "Bršno",
+            "slug": "brsno-me15l010"
+          },
+          "code": {
+            "id": "ME15L010",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME16",
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      },
+      "code": {
+        "id": "ME16",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME16L001",
+          "name": {
+            "local": "Plužine",
+            "en": "Plužine",
+            "slug": "pluzine-me16l001"
+          },
+          "code": {
+            "id": "ME16L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME16L002",
+          "name": {
+            "local": "Bezuje",
+            "en": "Bezuje",
+            "slug": "bezuje-me16l002"
+          },
+          "code": {
+            "id": "ME16L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME16L003",
+          "name": {
+            "local": "Boriđje",
+            "en": "Boriđje",
+            "slug": "bori-je-me16l003"
+          },
+          "code": {
+            "id": "ME16L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME16L004",
+          "name": {
+            "local": "Trsa",
+            "en": "Trsa",
+            "slug": "trsa-me16l004"
+          },
+          "code": {
+            "id": "ME16L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME16L005",
+          "name": {
+            "local": "Pišđe",
+            "en": "Pišđe",
+            "slug": "pis-e-me16l005"
+          },
+          "code": {
+            "id": "ME16L005",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME17",
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      },
+      "code": {
+        "id": "ME17",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME17L001",
+          "name": {
+            "local": "Ã�urÄ‘evića Tara",
+            "en": "Ã�urÄ‘evića Tara",
+            "slug": "a-ura-evica-tara-me17l001"
+          },
+          "code": {
+            "id": "ME17L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L002",
+          "name": {
+            "local": "Trnovice",
+            "en": "Trnovice",
+            "slug": "trnovice-me17l002"
+          },
+          "code": {
+            "id": "ME17L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L003",
+          "name": {
+            "local": "Kukavice",
+            "en": "Kukavice",
+            "slug": "kukavice-me17l003"
+          },
+          "code": {
+            "id": "ME17L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L004",
+          "name": {
+            "local": "RaÄ‘evići",
+            "en": "RaÄ‘evići",
+            "slug": "raa-evici-me17l004"
+          },
+          "code": {
+            "id": "ME17L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L005",
+          "name": {
+            "local": "Kovađevići",
+            "en": "Kovađevići",
+            "slug": "kova-evici-me17l005"
+          },
+          "code": {
+            "id": "ME17L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L006",
+          "name": {
+            "local": "Čestin",
+            "en": "Čestin",
+            "slug": "cestin-me17l006"
+          },
+          "code": {
+            "id": "ME17L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L007",
+          "name": {
+            "local": "Bobovo",
+            "en": "Bobovo",
+            "slug": "bobovo-me17l007"
+          },
+          "code": {
+            "id": "ME17L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L008",
+          "name": {
+            "local": "Potkovađ",
+            "en": "Potkovađ",
+            "slug": "potkova-me17l008"
+          },
+          "code": {
+            "id": "ME17L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L009",
+          "name": {
+            "local": "Lijeska",
+            "en": "Lijeska",
+            "slug": "lijeska-me17l009"
+          },
+          "code": {
+            "id": "ME17L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L010",
+          "name": {
+            "local": "Å ula",
+            "en": "Å ula",
+            "slug": "a-ula-me17l010"
+          },
+          "code": {
+            "id": "ME17L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L011",
+          "name": {
+            "local": "Å ljuke",
+            "en": "Å ljuke",
+            "slug": "a-ljuke-me17l011"
+          },
+          "code": {
+            "id": "ME17L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L012",
+          "name": {
+            "local": "Kosanica",
+            "en": "Kosanica",
+            "slug": "kosanica-me17l012"
+          },
+          "code": {
+            "id": "ME17L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L013",
+          "name": {
+            "local": "Rasova",
+            "en": "Rasova",
+            "slug": "rasova-me17l013"
+          },
+          "code": {
+            "id": "ME17L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L014",
+          "name": {
+            "local": "Moraice",
+            "en": "Moraice",
+            "slug": "moraice-me17l014"
+          },
+          "code": {
+            "id": "ME17L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L015",
+          "name": {
+            "local": "Glibaći",
+            "en": "Glibaći",
+            "slug": "glibaci-me17l015"
+          },
+          "code": {
+            "id": "ME17L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L016",
+          "name": {
+            "local": "Nange",
+            "en": "Nange",
+            "slug": "nange-me17l016"
+          },
+          "code": {
+            "id": "ME17L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L017",
+          "name": {
+            "local": "Vrulja",
+            "en": "Vrulja",
+            "slug": "vrulja-me17l017"
+          },
+          "code": {
+            "id": "ME17L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L018",
+          "name": {
+            "local": "Vaškovo",
+            "en": "Vaškovo",
+            "slug": "vaskovo-me17l018"
+          },
+          "code": {
+            "id": "ME17L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L019",
+          "name": {
+            "local": "Premćani",
+            "en": "Premćani",
+            "slug": "premcani-me17l019"
+          },
+          "code": {
+            "id": "ME17L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L020",
+          "name": {
+            "local": "Lever Tara",
+            "en": "Lever Tara",
+            "slug": "lever-tara-me17l020"
+          },
+          "code": {
+            "id": "ME17L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME17L021",
+          "name": {
+            "local": "Pljevlja",
+            "en": "Pljevlja",
+            "slug": "pljevlja-me17l021"
+          },
+          "code": {
+            "id": "ME17L021",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME18",
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      },
+      "code": {
+        "id": "ME18",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME18L001",
+          "name": {
+            "local": "Biođe",
+            "en": "Biođe",
+            "slug": "bio-e-me18l001"
+          },
+          "code": {
+            "id": "ME18L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L002",
+          "name": {
+            "local": "Donji Kokoti",
+            "en": "Donji Kokoti",
+            "slug": "donji-kokoti-me18l002"
+          },
+          "code": {
+            "id": "ME18L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L003",
+          "name": {
+            "local": "Daljam",
+            "en": "Daljam",
+            "slug": "daljam-me18l003"
+          },
+          "code": {
+            "id": "ME18L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L004",
+          "name": {
+            "local": "Ubli",
+            "en": "Ubli",
+            "slug": "ubli-me18l004"
+          },
+          "code": {
+            "id": "ME18L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L005",
+          "name": {
+            "local": "Buronji",
+            "en": "Buronji",
+            "slug": "buronji-me18l005"
+          },
+          "code": {
+            "id": "ME18L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L006",
+          "name": {
+            "local": "Bijelo Polje",
+            "en": "Bijelo Polje",
+            "slug": "bijelo-polje-me18l006"
+          },
+          "code": {
+            "id": "ME18L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L007",
+          "name": {
+            "local": "Bigor",
+            "en": "Bigor",
+            "slug": "bigor-me18l007"
+          },
+          "code": {
+            "id": "ME18L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L008",
+          "name": {
+            "local": "Beri",
+            "en": "Beri",
+            "slug": "beri-me18l008"
+          },
+          "code": {
+            "id": "ME18L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L009",
+          "name": {
+            "local": "Kurilo",
+            "en": "Kurilo",
+            "slug": "kurilo-me18l009"
+          },
+          "code": {
+            "id": "ME18L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L010",
+          "name": {
+            "local": "Gornji Kokoti",
+            "en": "Gornji Kokoti",
+            "slug": "gornji-kokoti-me18l010"
+          },
+          "code": {
+            "id": "ME18L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L011",
+          "name": {
+            "local": "Vranjina",
+            "en": "Vranjina",
+            "slug": "vranjina-me18l011"
+          },
+          "code": {
+            "id": "ME18L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L012",
+          "name": {
+            "local": "Vranj",
+            "en": "Vranj",
+            "slug": "vranj-me18l012"
+          },
+          "code": {
+            "id": "ME18L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L013",
+          "name": {
+            "local": "Bobija",
+            "en": "Bobija",
+            "slug": "bobija-me18l013"
+          },
+          "code": {
+            "id": "ME18L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L014",
+          "name": {
+            "local": "Botun",
+            "en": "Botun",
+            "slug": "botun-me18l014"
+          },
+          "code": {
+            "id": "ME18L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L015",
+          "name": {
+            "local": "Crvena Paprat",
+            "en": "Crvena Paprat",
+            "slug": "crvena-paprat-me18l015"
+          },
+          "code": {
+            "id": "ME18L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L016",
+          "name": {
+            "local": "Bistrice",
+            "en": "Bistrice",
+            "slug": "bistrice-me18l016"
+          },
+          "code": {
+            "id": "ME18L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L017",
+          "name": {
+            "local": "Goljemadi",
+            "en": "Goljemadi",
+            "slug": "goljemadi-me18l017"
+          },
+          "code": {
+            "id": "ME18L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L018",
+          "name": {
+            "local": "Ponari",
+            "en": "Ponari",
+            "slug": "ponari-me18l018"
+          },
+          "code": {
+            "id": "ME18L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L019",
+          "name": {
+            "local": "Tuzi",
+            "en": "Tuzi",
+            "slug": "tuzi-me18l019"
+          },
+          "code": {
+            "id": "ME18L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L020",
+          "name": {
+            "local": "Mojanovići",
+            "en": "Mojanovići",
+            "slug": "mojanovici-me18l020"
+          },
+          "code": {
+            "id": "ME18L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L021",
+          "name": {
+            "local": "Mataguži",
+            "en": "Mataguži",
+            "slug": "mataguzi-me18l021"
+          },
+          "code": {
+            "id": "ME18L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L022",
+          "name": {
+            "local": "Balođi",
+            "en": "Balođi",
+            "slug": "balo-i-me18l022"
+          },
+          "code": {
+            "id": "ME18L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L023",
+          "name": {
+            "local": "Liješnje",
+            "en": "Liješnje",
+            "slug": "lijesnje-me18l023"
+          },
+          "code": {
+            "id": "ME18L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L024",
+          "name": {
+            "local": "Lekići",
+            "en": "Lekići",
+            "slug": "lekici-me18l024"
+          },
+          "code": {
+            "id": "ME18L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L025",
+          "name": {
+            "local": "Grbavci",
+            "en": "Grbavci",
+            "slug": "grbavci-me18l025"
+          },
+          "code": {
+            "id": "ME18L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L026",
+          "name": {
+            "local": "Farmaci",
+            "en": "Farmaci",
+            "slug": "farmaci-me18l026"
+          },
+          "code": {
+            "id": "ME18L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L027",
+          "name": {
+            "local": "Pikalja",
+            "en": "Pikalja",
+            "slug": "pikalja-me18l027"
+          },
+          "code": {
+            "id": "ME18L027",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L028",
+          "name": {
+            "local": "Dodoši",
+            "en": "Dodoši",
+            "slug": "dodosi-me18l028"
+          },
+          "code": {
+            "id": "ME18L028",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L029",
+          "name": {
+            "local": "Stijena",
+            "en": "Stijena",
+            "slug": "stijena-me18l029"
+          },
+          "code": {
+            "id": "ME18L029",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L030",
+          "name": {
+            "local": "Progonovići",
+            "en": "Progonovići",
+            "slug": "progonovici-me18l030"
+          },
+          "code": {
+            "id": "ME18L030",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L031",
+          "name": {
+            "local": "Dinosa",
+            "en": "Dinosa",
+            "slug": "dinosa-me18l031"
+          },
+          "code": {
+            "id": "ME18L031",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME18L032",
+          "name": {
+            "local": "Goricani",
+            "en": "Goricani",
+            "slug": "goricani-me18l032"
+          },
+          "code": {
+            "id": "ME18L032",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME19",
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      },
+      "code": {
+        "id": "ME19",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME19L001",
+          "name": {
+            "local": "Lepetani",
+            "en": "Lepetani",
+            "slug": "lepetani-me19l001"
+          },
+          "code": {
+            "id": "ME19L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME19L002",
+          "name": {
+            "local": "Tivat",
+            "en": "Tivat",
+            "slug": "tivat-me19l002"
+          },
+          "code": {
+            "id": "ME19L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME19L003",
+          "name": {
+            "local": "Mrđevac",
+            "en": "Mrđevac",
+            "slug": "mr-evac-me19l003"
+          },
+          "code": {
+            "id": "ME19L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME19L004",
+          "name": {
+            "local": "Donja Lastva",
+            "en": "Donja Lastva",
+            "slug": "donja-lastva-me19l004"
+          },
+          "code": {
+            "id": "ME19L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME19L005",
+          "name": {
+            "local": "Milovići",
+            "en": "Milovići",
+            "slug": "milovici-me19l005"
+          },
+          "code": {
+            "id": "ME19L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME19L006",
+          "name": {
+            "local": "Baošići",
+            "en": "Baošići",
+            "slug": "baosici-me19l006"
+          },
+          "code": {
+            "id": "ME19L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME19L007",
+          "name": {
+            "local": "Kamenari",
+            "en": "Kamenari",
+            "slug": "kamenari-me19l007"
+          },
+          "code": {
+            "id": "ME19L007",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME20",
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      },
+      "code": {
+        "id": "ME20",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME20L001",
+          "name": {
+            "local": "Duži",
+            "en": "Duži",
+            "slug": "duzi-me20l001"
+          },
+          "code": {
+            "id": "ME20L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L002",
+          "name": {
+            "local": "Dubrovsko",
+            "en": "Dubrovsko",
+            "slug": "dubrovsko-me20l002"
+          },
+          "code": {
+            "id": "ME20L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L003",
+          "name": {
+            "local": "Donja Bukovica",
+            "en": "Donja Bukovica",
+            "slug": "donja-bukovica-me20l003"
+          },
+          "code": {
+            "id": "ME20L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L004",
+          "name": {
+            "local": "Komarnica",
+            "en": "Komarnica",
+            "slug": "komarnica-me20l004"
+          },
+          "code": {
+            "id": "ME20L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L005",
+          "name": {
+            "local": "Gornja Bukovica",
+            "en": "Gornja Bukovica",
+            "slug": "gornja-bukovica-me20l005"
+          },
+          "code": {
+            "id": "ME20L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L006",
+          "name": {
+            "local": "Pošćenje",
+            "en": "Pošćenje",
+            "slug": "poscenje-me20l006"
+          },
+          "code": {
+            "id": "ME20L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L007",
+          "name": {
+            "local": "Strug",
+            "en": "Strug",
+            "slug": "strug-me20l007"
+          },
+          "code": {
+            "id": "ME20L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L008",
+          "name": {
+            "local": "Miloševići",
+            "en": "Miloševići",
+            "slug": "milosevici-me20l008"
+          },
+          "code": {
+            "id": "ME20L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L009",
+          "name": {
+            "local": "Mokro",
+            "en": "Mokro",
+            "slug": "mokro-me20l009"
+          },
+          "code": {
+            "id": "ME20L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L010",
+          "name": {
+            "local": "Godijelji",
+            "en": "Godijelji",
+            "slug": "godijelji-me20l010"
+          },
+          "code": {
+            "id": "ME20L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L011",
+          "name": {
+            "local": "Dobra Sela",
+            "en": "Dobra Sela",
+            "slug": "dobra-sela-me20l011"
+          },
+          "code": {
+            "id": "ME20L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L012",
+          "name": {
+            "local": "Å avnik",
+            "en": "Å avnik",
+            "slug": "a-avnik-me20l012"
+          },
+          "code": {
+            "id": "ME20L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L013",
+          "name": {
+            "local": "Donja Bijela",
+            "en": "Donja Bijela",
+            "slug": "donja-bijela-me20l013"
+          },
+          "code": {
+            "id": "ME20L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L014",
+          "name": {
+            "local": "Provalija",
+            "en": "Provalija",
+            "slug": "provalija-me20l014"
+          },
+          "code": {
+            "id": "ME20L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME20L015",
+          "name": {
+            "local": "Malinsko",
+            "en": "Malinsko",
+            "slug": "malinsko-me20l015"
+          },
+          "code": {
+            "id": "ME20L015",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ME21",
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      },
+      "code": {
+        "id": "ME21",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "ME21L001",
+          "name": {
+            "local": "Žabljak",
+            "en": "Žabljak",
+            "slug": "zabljak-me21l001"
+          },
+          "code": {
+            "id": "ME21L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L002",
+          "name": {
+            "local": "Palež",
+            "en": "Palež",
+            "slug": "palez-me21l002"
+          },
+          "code": {
+            "id": "ME21L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L003",
+          "name": {
+            "local": "Ninkovići",
+            "en": "Ninkovići",
+            "slug": "ninkovici-me21l003"
+          },
+          "code": {
+            "id": "ME21L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L004",
+          "name": {
+            "local": "Novakovići",
+            "en": "Novakovići",
+            "slug": "novakovici-me21l004"
+          },
+          "code": {
+            "id": "ME21L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L005",
+          "name": {
+            "local": "NjegovuÄ‘a",
+            "en": "NjegovuÄ‘a",
+            "slug": "njegovua-a-me21l005"
+          },
+          "code": {
+            "id": "ME21L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L006",
+          "name": {
+            "local": "Å umanovac",
+            "en": "Å umanovac",
+            "slug": "a-umanovac-me21l006"
+          },
+          "code": {
+            "id": "ME21L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L007",
+          "name": {
+            "local": "Virak",
+            "en": "Virak",
+            "slug": "virak-me21l007"
+          },
+          "code": {
+            "id": "ME21L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L008",
+          "name": {
+            "local": "Podgora",
+            "en": "Podgora",
+            "slug": "podgora-me21l008"
+          },
+          "code": {
+            "id": "ME21L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L009",
+          "name": {
+            "local": "Crna Gora",
+            "en": "Crna Gora",
+            "slug": "crna-gora-me21l009"
+          },
+          "code": {
+            "id": "ME21L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L010",
+          "name": {
+            "local": "Å ljivansko",
+            "en": "Å ljivansko",
+            "slug": "a-ljivansko-me21l010"
+          },
+          "code": {
+            "id": "ME21L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L011",
+          "name": {
+            "local": "Pašina Voda",
+            "en": "Pašina Voda",
+            "slug": "pasina-voda-me21l011"
+          },
+          "code": {
+            "id": "ME21L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L012",
+          "name": {
+            "local": "Pitomine",
+            "en": "Pitomine",
+            "slug": "pitomine-me21l012"
+          },
+          "code": {
+            "id": "ME21L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "ME21L013",
+          "name": {
+            "local": "Motiđki Gaj",
+            "en": "Motiđki Gaj",
+            "slug": "moti-ki-gaj-me21l013"
+          },
+          "code": {
+            "id": "ME21L013",
+            "iso": null
+          }
+        }
+      ]
+    }
+  ]
+}

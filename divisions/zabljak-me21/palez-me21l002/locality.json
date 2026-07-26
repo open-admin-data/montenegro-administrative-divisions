@@ -1,0 +1,45 @@
+{
+  "id": "ME21L002",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Palež",
+    "en": "Palež",
+    "slug": "palez-me21l002"
+  },
+  "code": {
+    "id": "ME21L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME21",
+    "level": 1,
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.18",
+    "lon": "19.135"
+  },
+  "metadata": {},
+  "source": {}
+}

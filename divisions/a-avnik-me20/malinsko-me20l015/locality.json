@@ -1,0 +1,45 @@
+{
+  "id": "ME20L015",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Malinsko",
+    "en": "Malinsko",
+    "slug": "malinsko-me20l015"
+  },
+  "code": {
+    "id": "ME20L015",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.941",
+    "lon": "19.163"
+  },
+  "metadata": {},
+  "source": {}
+}

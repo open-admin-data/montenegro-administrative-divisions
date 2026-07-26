@@ -1,0 +1,45 @@
+{
+  "id": "ME18L013",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Bobija",
+    "en": "Bobija",
+    "slug": "bobija-me18l013"
+  },
+  "code": {
+    "id": "ME18L013",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.348",
+    "lon": "19.142"
+  },
+  "metadata": {},
+  "source": {}
+}

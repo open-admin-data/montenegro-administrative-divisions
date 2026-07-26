@@ -1,0 +1,45 @@
+{
+  "id": "ME21L005",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "NjegovuÄ‘a",
+    "en": "NjegovuÄ‘a",
+    "slug": "njegovua-a-me21l005"
+  },
+  "code": {
+    "id": "ME21L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME21",
+    "level": 1,
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.123",
+    "lon": "19.22"
+  },
+  "metadata": {},
+  "source": {}
+}

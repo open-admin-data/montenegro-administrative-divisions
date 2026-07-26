@@ -1,0 +1,45 @@
+{
+  "id": "ME18L015",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Crvena Paprat",
+    "en": "Crvena Paprat",
+    "slug": "crvena-paprat-me18l015"
+  },
+  "code": {
+    "id": "ME18L015",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.469",
+    "lon": "19.114"
+  },
+  "metadata": {},
+  "source": {}
+}

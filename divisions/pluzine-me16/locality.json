@@ -1,0 +1,227 @@
+[
+  {
+    "id": "ME16L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bezuje",
+      "en": "Bezuje",
+      "slug": "bezuje-me16l002"
+    },
+    "code": {
+      "id": "ME16L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.052",
+      "lon": "18.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Boriđje",
+      "en": "Boriđje",
+      "slug": "bori-je-me16l003"
+    },
+    "code": {
+      "id": "ME16L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.134",
+      "lon": "18.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pišđe",
+      "en": "Pišđe",
+      "slug": "pis-e-me16l005"
+    },
+    "code": {
+      "id": "ME16L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.157",
+      "lon": "18.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Plužine",
+      "en": "Plužine",
+      "slug": "pluzine-me16l001"
+    },
+    "code": {
+      "id": "ME16L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.153",
+      "lon": "18.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME16L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Trsa",
+      "en": "Trsa",
+      "slug": "trsa-me16l004"
+    },
+    "code": {
+      "id": "ME16L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME16",
+        "level": 1,
+        "name": {
+          "local": "Plužine",
+          "en": "Plužine",
+          "slug": "pluzine-me16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.191",
+      "lon": "18.946"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

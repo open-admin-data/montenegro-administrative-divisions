@@ -1,0 +1,33 @@
+{
+  "id": "ME10",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Berane",
+    "en": "Berane",
+    "slug": "berane-me10"
+  },
+  "code": {
+    "id": "ME10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.846",
+    "lon": "19.94"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/berane-me10/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME16L002",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Bezuje",
+    "en": "Bezuje",
+    "slug": "bezuje-me16l002"
+  },
+  "code": {
+    "id": "ME16L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME16",
+    "level": 1,
+    "name": {
+      "local": "Plužine",
+      "en": "Plužine",
+      "slug": "pluzine-me16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME16",
+      "level": 1,
+      "name": {
+        "local": "Plužine",
+        "en": "Plužine",
+        "slug": "pluzine-me16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.052",
+    "lon": "18.899"
+  },
+  "metadata": {},
+  "source": {}
+}

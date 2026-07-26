@@ -1,0 +1,45 @@
+{
+  "id": "ME18L027",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Pikalja",
+    "en": "Pikalja",
+    "slug": "pikalja-me18l027"
+  },
+  "code": {
+    "id": "ME18L027",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.405",
+    "lon": "19.379"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ME07L003",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ã�enovići",
+    "en": "Ã�enovići",
+    "slug": "a-enovici-me07l003"
+  },
+  "code": {
+    "id": "ME07L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME07",
+    "level": 1,
+    "name": {
+      "local": "Herceg Novi",
+      "en": "Herceg Novi",
+      "slug": "herceg-novi-me07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME07",
+      "level": 1,
+      "name": {
+        "local": "Herceg Novi",
+        "en": "Herceg Novi",
+        "slug": "herceg-novi-me07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.437",
+    "lon": "18.602"
+  },
+  "metadata": {},
+  "source": {}
+}

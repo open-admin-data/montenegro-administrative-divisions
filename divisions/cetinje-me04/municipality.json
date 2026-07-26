@@ -1,0 +1,33 @@
+{
+  "id": "ME04",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cetinje",
+    "en": "Cetinje",
+    "slug": "cetinje-me04"
+  },
+  "code": {
+    "id": "ME04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.528",
+    "lon": "18.859"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/cetinje-me04/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

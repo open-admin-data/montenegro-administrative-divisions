@@ -1,0 +1,45 @@
+{
+  "id": "ME20L005",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Gornja Bukovica",
+    "en": "Gornja Bukovica",
+    "slug": "gornja-bukovica-me20l005"
+  },
+  "code": {
+    "id": "ME20L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.037",
+    "lon": "19.138"
+  },
+  "metadata": {},
+  "source": {}
+}

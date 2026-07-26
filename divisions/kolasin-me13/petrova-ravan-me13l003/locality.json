@@ -1,0 +1,45 @@
+{
+  "id": "ME13L003",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Petrova Ravan",
+    "en": "Petrova Ravan",
+    "slug": "petrova-ravan-me13l003"
+  },
+  "code": {
+    "id": "ME13L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME13",
+    "level": 1,
+    "name": {
+      "local": "Kolašin",
+      "en": "Kolašin",
+      "slug": "kolasin-me13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.729",
+    "lon": "19.416"
+  },
+  "metadata": {},
+  "source": {}
+}

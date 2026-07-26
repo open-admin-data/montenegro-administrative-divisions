@@ -1,0 +1,33 @@
+{
+  "id": "ME06",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Plav",
+    "en": "Plav",
+    "slug": "plav-me06"
+  },
+  "code": {
+    "id": "ME06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.6",
+    "lon": "19.936"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/plav-me06/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

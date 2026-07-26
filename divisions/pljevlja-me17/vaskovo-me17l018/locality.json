@@ -1,0 +1,45 @@
+{
+  "id": "ME17L018",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Vaškovo",
+    "en": "Vaškovo",
+    "slug": "vaskovo-me17l018"
+  },
+  "code": {
+    "id": "ME17L018",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME17",
+    "level": 1,
+    "name": {
+      "local": "Pljevlja",
+      "en": "Pljevlja",
+      "slug": "pljevlja-me17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME17",
+      "level": 1,
+      "name": {
+        "local": "Pljevlja",
+        "en": "Pljevlja",
+        "slug": "pljevlja-me17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.094",
+    "lon": "19.402"
+  },
+  "metadata": {},
+  "source": {}
+}

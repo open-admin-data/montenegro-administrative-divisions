@@ -1,0 +1,45 @@
+{
+  "id": "ME18L016",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Bistrice",
+    "en": "Bistrice",
+    "slug": "bistrice-me18l016"
+  },
+  "code": {
+    "id": "ME18L016",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME18",
+    "level": 1,
+    "name": {
+      "local": "Podgorica",
+      "en": "Podgorica",
+      "slug": "podgorica-me18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME18",
+      "level": 1,
+      "name": {
+        "local": "Podgorica",
+        "en": "Podgorica",
+        "slug": "podgorica-me18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.307",
+    "lon": "19.185"
+  },
+  "metadata": {},
+  "source": {}
+}

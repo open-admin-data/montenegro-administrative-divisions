@@ -1,0 +1,33 @@
+{
+  "id": "ME05",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Rožaje",
+    "en": "Rožaje",
+    "slug": "rozaje-me05"
+  },
+  "code": {
+    "id": "ME05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.874",
+    "lon": "20.175"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/rozaje-me05/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

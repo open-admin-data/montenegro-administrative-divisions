@@ -1,0 +1,74 @@
+# Žabljak — Montenegro Administrative Divisions
+
+> 13 localitys
+> Code: ME21
+> Coordinates: 43.119, 19.177
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Å ljivansko
+
+Code: ME21L010, Coordinates: 43.128, 19.3
+
+
+### Å umanovac
+
+Code: ME21L006, Coordinates: 43.155, 19.188
+
+
+### Crna Gora
+
+Code: ME21L009, Coordinates: 43.216, 19.005
+
+
+### Motiđki Gaj
+
+Code: ME21L013, Coordinates: 43.13, 19.112
+
+
+### Ninkovići
+
+Code: ME21L003, Coordinates: 43.18, 19.2
+
+
+### NjegovuÄ‘a
+
+Code: ME21L005, Coordinates: 43.123, 19.22
+
+
+### Novakovići
+
+Code: ME21L004, Coordinates: 43.087, 19.165
+
+
+### Palež
+
+Code: ME21L002, Coordinates: 43.18, 19.135
+
+
+### Pašina Voda
+
+Code: ME21L011, Coordinates: 43.102, 19.118
+
+
+### Pitomine
+
+Code: ME21L012, Coordinates: 43.161, 19.107
+
+
+### Podgora
+
+Code: ME21L008, Coordinates: 43.199, 19.154
+
+
+### Virak
+
+Code: ME21L007, Coordinates: 43.118, 19.112
+
+
+### Žabljak
+
+Code: ME21L001, Coordinates: 43.154, 19.123
+
+

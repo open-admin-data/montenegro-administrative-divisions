@@ -1,0 +1,33 @@
+{
+  "id": "ME13",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Kolašin",
+    "en": "Kolašin",
+    "slug": "kolasin-me13"
+  },
+  "code": {
+    "id": "ME13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.794",
+    "lon": "19.405"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/kolasin-me13/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,114 @@
+# Pljevlja — Montenegro Administrative Divisions
+
+> 21 localitys
+> Code: ME17
+> Coordinates: 43.295, 19.243
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Å ljuke
+
+Code: ME17L011, Coordinates: 43.361, 19.128
+
+
+### Å ula
+
+Code: ME17L010, Coordinates: 43.385, 19.073
+
+
+### Ã�urÄ‘evića Tara
+
+Code: ME17L001, Coordinates: 43.159, 19.297
+
+
+### Bobovo
+
+Code: ME17L007, Coordinates: 43.271, 19.129
+
+
+### Čestin
+
+Code: ME17L006, Coordinates: 43.418, 19.03
+
+
+### Glibaći
+
+Code: ME17L015, Coordinates: 43.22, 19.238
+
+
+### Kosanica
+
+Code: ME17L012, Coordinates: 43.205, 19.318
+
+
+### Kovađevići
+
+Code: ME17L005, Coordinates: 43.473, 19.015
+
+
+### Kukavice
+
+Code: ME17L003, Coordinates: 43.5, 19.082
+
+
+### Lever Tara
+
+Code: ME17L020, Coordinates: 43.181, 19.248
+
+
+### Lijeska
+
+Code: ME17L009, Coordinates: 43.221, 19.412
+
+
+### Moraice
+
+Code: ME17L014, Coordinates: 43.272, 19.134
+
+
+### Nange
+
+Code: ME17L016, Coordinates: 43.421, 19.096
+
+
+### Pljevlja
+
+Code: ME17L021, Coordinates: 43.357, 19.358
+
+
+### Potkovađ
+
+Code: ME17L008, Coordinates: 43.464, 19.108
+
+
+### Premćani
+
+Code: ME17L019, Coordinates: 43.12, 19.371
+
+
+### RaÄ‘evići
+
+Code: ME17L004, Coordinates: 43.444, 19.158
+
+
+### Rasova
+
+Code: ME17L013, Coordinates: 43.148, 19.269
+
+
+### Trnovice
+
+Code: ME17L002, Coordinates: 43.354, 19.188
+
+
+### Vaškovo
+
+Code: ME17L018, Coordinates: 43.094, 19.402
+
+
+### Vrulja
+
+Code: ME17L017, Coordinates: 43.217, 19.462
+
+

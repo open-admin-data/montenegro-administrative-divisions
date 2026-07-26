@@ -1,0 +1,45 @@
+{
+  "id": "ME15L009",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Oblatno",
+    "en": "Oblatno",
+    "slug": "oblatno-me15l009"
+  },
+  "code": {
+    "id": "ME15L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME15",
+    "level": 1,
+    "name": {
+      "local": "Nikšic",
+      "en": "Nikšic",
+      "slug": "niksic-me15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.759",
+    "lon": "19.072"
+  },
+  "metadata": {},
+  "source": {}
+}

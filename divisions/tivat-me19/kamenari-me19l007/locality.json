@@ -1,0 +1,45 @@
+{
+  "id": "ME19L007",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Kamenari",
+    "en": "Kamenari",
+    "slug": "kamenari-me19l007"
+  },
+  "code": {
+    "id": "ME19L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME19",
+    "level": 1,
+    "name": {
+      "local": "Tivat",
+      "en": "Tivat",
+      "slug": "tivat-me19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME19",
+      "level": 1,
+      "name": {
+        "local": "Tivat",
+        "en": "Tivat",
+        "slug": "tivat-me19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.467",
+    "lon": "18.673"
+  },
+  "metadata": {},
+  "source": {}
+}

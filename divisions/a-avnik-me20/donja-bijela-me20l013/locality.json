@@ -1,0 +1,45 @@
+{
+  "id": "ME20L013",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Donja Bijela",
+    "en": "Donja Bijela",
+    "slug": "donja-bijela-me20l013"
+  },
+  "code": {
+    "id": "ME20L013",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.914",
+    "lon": "19.129"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ME16",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Plužine",
+    "en": "Plužine",
+    "slug": "pluzine-me16"
+  },
+  "code": {
+    "id": "ME16",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.179",
+    "lon": "18.85"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/pluzine-me16/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

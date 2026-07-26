@@ -1,0 +1,45 @@
+{
+  "id": "ME21L012",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Pitomine",
+    "en": "Pitomine",
+    "slug": "pitomine-me21l012"
+  },
+  "code": {
+    "id": "ME21L012",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME21",
+    "level": 1,
+    "name": {
+      "local": "Žabljak",
+      "en": "Žabljak",
+      "slug": "zabljak-me21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME21",
+      "level": 1,
+      "name": {
+        "local": "Žabljak",
+        "en": "Žabljak",
+        "slug": "zabljak-me21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.161",
+    "lon": "19.107"
+  },
+  "metadata": {},
+  "source": {}
+}

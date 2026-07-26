@@ -1,0 +1,14 @@
+# Plav — Montenegro Administrative Divisions
+
+> 1 localitys
+> Code: ME06
+> Coordinates: 42.6, 19.936
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Prnjavor
+
+Code: ME06L001, Coordinates: 42.598, 19.951
+
+

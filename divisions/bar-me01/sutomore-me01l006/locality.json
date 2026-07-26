@@ -1,0 +1,45 @@
+{
+  "id": "ME01L006",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Sutomore",
+    "en": "Sutomore",
+    "slug": "sutomore-me01l006"
+  },
+  "code": {
+    "id": "ME01L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME01",
+    "level": 1,
+    "name": {
+      "local": "Bar",
+      "en": "Bar",
+      "slug": "bar-me01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.143",
+    "lon": "19.047"
+  },
+  "metadata": {},
+  "source": {}
+}

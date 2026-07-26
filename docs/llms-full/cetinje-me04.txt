@@ -1,0 +1,79 @@
+# Cetinje — Montenegro Administrative Divisions
+
+> 14 localitys
+> Code: ME04
+> Coordinates: 42.528, 18.859
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Å titari
+
+Code: ME04L010, Coordinates: 42.441, 19.02
+
+
+### Bjeloši
+
+Code: ME04L008, Coordinates: 42.373, 18.9
+
+
+### Brežine
+
+Code: ME04L007, Coordinates: 42.393, 19.114
+
+
+### Ceklin
+
+Code: ME04L006, Coordinates: 42.358, 18.981
+
+
+### Dobrsko Selo
+
+Code: ME04L003, Coordinates: 42.379, 18.964
+
+
+### Drušići
+
+Code: ME04L013, Coordinates: 42.356, 19.092
+
+
+### Gluhi Do
+
+Code: ME04L009, Coordinates: 42.307, 18.953
+
+
+### Kotor
+
+Code: ME04L002, Coordinates: 42.421, 18.768
+
+
+### Meterizi
+
+Code: ME04L012, Coordinates: 42.378, 19.056
+
+
+### Njeguši
+
+Code: ME04L004, Coordinates: 42.434, 18.81
+
+
+### Ođinići
+
+Code: ME04L011, Coordinates: 42.354, 18.918
+
+
+### Rijeka Crnojevića
+
+Code: ME04L001, Coordinates: 42.356, 19.025
+
+
+### Rvaši
+
+Code: ME04L005, Coordinates: 42.371, 19.089
+
+
+### Skaljari
+
+Code: ME04L014, Coordinates: 42.419, 18.766
+
+

@@ -1,0 +1,33 @@
+{
+  "id": "ME17",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pljevlja",
+    "en": "Pljevlja",
+    "slug": "pljevlja-me17"
+  },
+  "code": {
+    "id": "ME17",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.295",
+    "lon": "19.243"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/pljevlja-me17/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ME15",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Nikšic",
+    "en": "Nikšic",
+    "slug": "niksic-me15"
+  },
+  "code": {
+    "id": "ME15",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.865",
+    "lon": "18.717"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/niksic-me15/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

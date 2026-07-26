@@ -1,0 +1,45 @@
+{
+  "id": "ME13L004",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "MeÄ‘urijeđje",
+    "en": "MeÄ‘urijeđje",
+    "slug": "mea-urije-je-me13l004"
+  },
+  "code": {
+    "id": "ME13L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME13",
+    "level": 1,
+    "name": {
+      "local": "Kolašin",
+      "en": "Kolašin",
+      "slug": "kolasin-me13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.724",
+    "lon": "19.367"
+  },
+  "metadata": {},
+  "source": {}
+}

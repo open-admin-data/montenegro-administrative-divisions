@@ -1,0 +1,54 @@
+# Bar — Montenegro Administrative Divisions
+
+> 9 localitys
+> Code: ME01
+> Coordinates: 42.173, 19.142
+> Last updated: 2026-07-26. License: CC-BY-4.0.
+
+## Localitys
+
+### Å ušanj
+
+Code: ME01L008, Coordinates: 42.116, 19.088
+
+
+### Bar
+
+Code: ME01L002, Coordinates: 42.093, 19.1
+
+
+### Dobra Voda
+
+Code: ME01L009, Coordinates: 42.049, 19.144
+
+
+### Dupilo
+
+Code: ME01L004, Coordinates: 42.259, 19.042
+
+
+### Otođići
+
+Code: ME01L003, Coordinates: 42.256, 18.988
+
+
+### Sotonići
+
+Code: ME01L007, Coordinates: 42.234, 19.049
+
+
+### Stari Bar
+
+Code: ME01L001, Coordinates: 42.09, 19.133
+
+
+### Sutomore
+
+Code: ME01L006, Coordinates: 42.143, 19.047
+
+
+### Virpazar
+
+Code: ME01L005, Coordinates: 42.246, 19.093
+
+

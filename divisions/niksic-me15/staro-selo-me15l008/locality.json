@@ -1,0 +1,45 @@
+{
+  "id": "ME15L008",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Staro Selo",
+    "en": "Staro Selo",
+    "slug": "staro-selo-me15l008"
+  },
+  "code": {
+    "id": "ME15L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME15",
+    "level": 1,
+    "name": {
+      "local": "Nikšic",
+      "en": "Nikšic",
+      "slug": "niksic-me15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME15",
+      "level": 1,
+      "name": {
+        "local": "Nikšic",
+        "en": "Nikšic",
+        "slug": "niksic-me15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.718",
+    "lon": "19.106"
+  },
+  "metadata": {},
+  "source": {}
+}

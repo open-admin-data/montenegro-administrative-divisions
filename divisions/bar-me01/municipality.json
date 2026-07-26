@@ -1,0 +1,33 @@
+{
+  "id": "ME01",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bar",
+    "en": "Bar",
+    "slug": "bar-me01"
+  },
+  "code": {
+    "id": "ME01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.173",
+    "lon": "19.142"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/bar-me01/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

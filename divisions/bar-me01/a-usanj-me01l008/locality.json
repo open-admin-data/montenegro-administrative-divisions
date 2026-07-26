@@ -1,0 +1,45 @@
+{
+  "id": "ME01L008",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Å ušanj",
+    "en": "Å ušanj",
+    "slug": "a-usanj-me01l008"
+  },
+  "code": {
+    "id": "ME01L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME01",
+    "level": 1,
+    "name": {
+      "local": "Bar",
+      "en": "Bar",
+      "slug": "bar-me01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.116",
+    "lon": "19.088"
+  },
+  "metadata": {},
+  "source": {}
+}

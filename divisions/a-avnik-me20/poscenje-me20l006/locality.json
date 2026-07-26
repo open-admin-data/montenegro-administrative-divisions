@@ -1,0 +1,45 @@
+{
+  "id": "ME20L006",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Pošćenje",
+    "en": "Pošćenje",
+    "slug": "poscenje-me20l006"
+  },
+  "code": {
+    "id": "ME20L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME20",
+    "level": 1,
+    "name": {
+      "local": "Å avnik",
+      "en": "Å avnik",
+      "slug": "a-avnik-me20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME20",
+      "level": 1,
+      "name": {
+        "local": "Å avnik",
+        "en": "Å avnik",
+        "slug": "a-avnik-me20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.974",
+    "lon": "19.066"
+  },
+  "metadata": {},
+  "source": {}
+}

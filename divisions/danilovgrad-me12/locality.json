@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "ME12L014",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bare Å umanovića",
+      "en": "Bare Å umanovića",
+      "slug": "bare-a-umanovica-me12l014"
+    },
+    "code": {
+      "id": "ME12L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.623",
+      "lon": "19.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L027",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bobulja",
+      "en": "Bobulja",
+      "slug": "bobulja-me12l027"
+    },
+    "code": {
+      "id": "ME12L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.554",
+      "lon": "19.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L008",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bogićevići",
+      "en": "Bogićevići",
+      "slug": "bogicevici-me12l008"
+    },
+    "code": {
+      "id": "ME12L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.578",
+      "lon": "19.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ćurilac",
+      "en": "Ćurilac",
+      "slug": "curilac-me12l004"
+    },
+    "code": {
+      "id": "ME12L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.535",
+      "lon": "19.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Danilovgrad",
+      "en": "Danilovgrad",
+      "slug": "danilovgrad-me12l002"
+    },
+    "code": {
+      "id": "ME12L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.554",
+      "lon": "19.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L017",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donje Selo",
+      "en": "Donje Selo",
+      "slug": "donje-selo-me12l017"
+    },
+    "code": {
+      "id": "ME12L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.544",
+      "lon": "19.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L020",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Martinići",
+      "en": "Donji Martinići",
+      "slug": "donji-martinici-me12l020"
+    },
+    "code": {
+      "id": "ME12L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.539",
+      "lon": "19.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L025",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Donji Rsojevići",
+      "en": "Donji Rsojevići",
+      "slug": "donji-rsojevici-me12l025"
+    },
+    "code": {
+      "id": "ME12L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.6",
+      "lon": "19.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L010",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Frutak",
+      "en": "Frutak",
+      "slug": "frutak-me12l010"
+    },
+    "code": {
+      "id": "ME12L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.586",
+      "lon": "19.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L009",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gorica",
+      "en": "Gorica",
+      "slug": "gorica-me12l009"
+    },
+    "code": {
+      "id": "ME12L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.563",
+      "lon": "19.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L013",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Grbe",
+      "en": "Grbe",
+      "slug": "grbe-me12l013"
+    },
+    "code": {
+      "id": "ME12L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.5",
+      "lon": "19.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L012",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gruda",
+      "en": "Gruda",
+      "slug": "gruda-me12l012"
+    },
+    "code": {
+      "id": "ME12L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.517",
+      "lon": "19.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L018",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Jastreb",
+      "en": "Jastreb",
+      "slug": "jastreb-me12l018"
+    },
+    "code": {
+      "id": "ME12L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.535",
+      "lon": "19.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L026",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kosić",
+      "en": "Kosić",
+      "slug": "kosic-me12l026"
+    },
+    "code": {
+      "id": "ME12L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.534",
+      "lon": "19.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L011",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kujava",
+      "en": "Kujava",
+      "slug": "kujava-me12l011"
+    },
+    "code": {
+      "id": "ME12L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.606",
+      "lon": "19.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L006",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lalevići",
+      "en": "Lalevići",
+      "slug": "lalevici-me12l006"
+    },
+    "code": {
+      "id": "ME12L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.565",
+      "lon": "19.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L019",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lazarev Krst",
+      "en": "Lazarev Krst",
+      "slug": "lazarev-krst-me12l019"
+    },
+    "code": {
+      "id": "ME12L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.504",
+      "lon": "19.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L024",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Malenza",
+      "en": "Malenza",
+      "slug": "malenza-me12l024"
+    },
+    "code": {
+      "id": "ME12L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.496",
+      "lon": "19.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L015",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mijokusovići",
+      "en": "Mijokusovići",
+      "slug": "mijokusovici-me12l015"
+    },
+    "code": {
+      "id": "ME12L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.63",
+      "lon": "19.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Orja Luka",
+      "en": "Orja Luka",
+      "slug": "orja-luka-me12l001"
+    },
+    "code": {
+      "id": "ME12L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.565",
+      "lon": "19.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L007",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Podglavica",
+      "en": "Podglavica",
+      "slug": "podglavica-me12l007"
+    },
+    "code": {
+      "id": "ME12L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.524",
+      "lon": "19.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L005",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Potkula",
+      "en": "Potkula",
+      "slug": "potkula-me12l005"
+    },
+    "code": {
+      "id": "ME12L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.571",
+      "lon": "19.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rošca",
+      "en": "Rošca",
+      "slug": "rosca-me12l003"
+    },
+    "code": {
+      "id": "ME12L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.66",
+      "lon": "19.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L022",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sekulići",
+      "en": "Sekulići",
+      "slug": "sekulici-me12l022"
+    },
+    "code": {
+      "id": "ME12L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.562",
+      "lon": "19.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L023",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Spuž",
+      "en": "Spuž",
+      "slug": "spuz-me12l023"
+    },
+    "code": {
+      "id": "ME12L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.508",
+      "lon": "19.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L016",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Viš",
+      "en": "Viš",
+      "slug": "vis-me12l016"
+    },
+    "code": {
+      "id": "ME12L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.613",
+      "lon": "19.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME12L021",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vuđica",
+      "en": "Vuđica",
+      "slug": "vu-ica-me12l021"
+    },
+    "code": {
+      "id": "ME12L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME12",
+      "level": 1,
+      "name": {
+        "local": "Danilovgrad",
+        "en": "Danilovgrad",
+        "slug": "danilovgrad-me12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME12",
+        "level": 1,
+        "name": {
+          "local": "Danilovgrad",
+          "en": "Danilovgrad",
+          "slug": "danilovgrad-me12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.575",
+      "lon": "19.108"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "ME04L013",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Drušići",
+    "en": "Drušići",
+    "slug": "drusici-me04l013"
+  },
+  "code": {
+    "id": "ME04L013",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME04",
+    "level": 1,
+    "name": {
+      "local": "Cetinje",
+      "en": "Cetinje",
+      "slug": "cetinje-me04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME04",
+      "level": 1,
+      "name": {
+        "local": "Cetinje",
+        "en": "Cetinje",
+        "slug": "cetinje-me04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.356",
+    "lon": "19.092"
+  },
+  "metadata": {},
+  "source": {}
+}

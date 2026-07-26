@@ -1,0 +1,33 @@
+{
+  "id": "ME14",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mojkovac",
+    "en": "Mojkovac",
+    "slug": "mojkovac-me14"
+  },
+  "code": {
+    "id": "ME14",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.973",
+    "lon": "19.493"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/mojkovac-me14/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

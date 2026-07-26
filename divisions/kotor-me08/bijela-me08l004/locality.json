@@ -1,0 +1,45 @@
+{
+  "id": "ME08L004",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Bijela",
+    "en": "Bijela",
+    "slug": "bijela-me08l004"
+  },
+  "code": {
+    "id": "ME08L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME08",
+    "level": 1,
+    "name": {
+      "local": "Kotor",
+      "en": "Kotor",
+      "slug": "kotor-me08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME08",
+      "level": 1,
+      "name": {
+        "local": "Kotor",
+        "en": "Kotor",
+        "slug": "kotor-me08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.453",
+    "lon": "18.656"
+  },
+  "metadata": {},
+  "source": {}
+}

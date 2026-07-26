@@ -1,0 +1,33 @@
+{
+  "id": "ME19",
+  "level": 1,
+  "level_name": {
+    "local": "Opština",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tivat",
+    "en": "Tivat",
+    "slug": "tivat-me19"
+  },
+  "code": {
+    "id": "ME19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.43",
+    "lon": "18.717"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/me/municipalities/tivat-me19/",
+    "api": "https://openadmindata.org/api/me/"
+  }
+}

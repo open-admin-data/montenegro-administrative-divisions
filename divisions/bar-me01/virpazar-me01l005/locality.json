@@ -1,0 +1,45 @@
+{
+  "id": "ME01L005",
+  "level": 2,
+  "level_name": {
+    "local": "Naselje",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Virpazar",
+    "en": "Virpazar",
+    "slug": "virpazar-me01l005"
+  },
+  "code": {
+    "id": "ME01L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "ME01",
+    "level": 1,
+    "name": {
+      "local": "Bar",
+      "en": "Bar",
+      "slug": "bar-me01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ME01",
+      "level": 1,
+      "name": {
+        "local": "Bar",
+        "en": "Bar",
+        "slug": "bar-me01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.246",
+    "lon": "19.093"
+  },
+  "metadata": {},
+  "source": {}
+}

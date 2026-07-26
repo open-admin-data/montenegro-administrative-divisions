@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ME13L001",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "KolaÂµin",
+      "en": "KolaÂµin",
+      "slug": "kolaa-in-me13l001"
+    },
+    "code": {
+      "id": "ME13L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.822",
+      "lon": "19.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME13L004",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "MeÄ‘urijeđje",
+      "en": "MeÄ‘urijeđje",
+      "slug": "mea-urije-je-me13l004"
+    },
+    "code": {
+      "id": "ME13L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.724",
+      "lon": "19.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME13L003",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Petrova Ravan",
+      "en": "Petrova Ravan",
+      "slug": "petrova-ravan-me13l003"
+    },
+    "code": {
+      "id": "ME13L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.729",
+      "lon": "19.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ME13L002",
+    "level": 2,
+    "level_name": {
+      "local": "Naselje",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Selišta",
+      "en": "Selišta",
+      "slug": "selista-me13l002"
+    },
+    "code": {
+      "id": "ME13L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ME13",
+      "level": 1,
+      "name": {
+        "local": "Kolašin",
+        "en": "Kolašin",
+        "slug": "kolasin-me13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ME13",
+        "level": 1,
+        "name": {
+          "local": "Kolašin",
+          "en": "Kolašin",
+          "slug": "kolasin-me13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.735",
+      "lon": "19.491"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
